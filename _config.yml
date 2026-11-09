@@ -1,0 +1,3 @@
+# Keep the main website source in Git without publishing its preview on Pages.
+exclude:
+  - website

@@ -43,7 +43,7 @@ Deploy **the contents of `website/`** as the document root on static hosting, su
 
 Keep HTML cache lifetimes short during cutover. Unknown paths should return HTTP 404 rather than serving the homepage with HTTP 200. This site is ordinary multi-page HTML and needs no SPA fallback.
 
-The existing GitHub Pages publication serves the marketplace from the repository root. Keeping its current configuration will make the new site available at the repository's `/website/` path after it is merged and published. Changing that Pages source to `website/`, or adding an apex-domain `CNAME`, would also change the existing marketplace publication. A separate static-host deployment of `website/` preserves both destinations.
+The existing GitHub Pages publication serves the marketplace from the repository root. The root `_config.yml` excludes `website/` from the Jekyll build, so the public `/website/` preview and its assets return 404. The source remains in this public repository; local previews and the packaged workflow artifact still work. A separate static-host deployment of the contents of `website/` is unaffected by the repository-level exclusion. Remove the exclusion only if publishing the GitHub Pages preview is intended. Changing the Pages source to `website/`, or adding an apex-domain `CNAME`, would also change the existing marketplace publication.
 
 The `Static website checks` workflow uploads the deployment folder as an artifact; it performs no deployment and needs no production credentials. A future deployment job can consume this artifact or upload `website/` directly. Do not upload `tools/`, `working/`, or installer binaries as website assets.
 

@@ -9,7 +9,7 @@ Static archive of the discontinued Loupedeck marketplace for software version 5.
 
 ## Static main website
 
-**[website/](website/)** contains an English-only static replacement for `loupedeck.com`: Home, a historical product overview, and software downloads, with an external Support Center link. Its images and fonts are local, and it needs no build or backend. The marketplace archive remains at the repository root.
+**[website/](website/)** contains an English-only static replacement for `loupedeck.com`: Home, a historical product overview, and software downloads, with an external Support Center link. Its images and fonts are local, and it needs no build or backend. The folder is excluded from GitHub Pages by `_config.yml`, so the public `/website/` preview is unavailable. The files remain in this public repository and can be previewed locally. The marketplace archive remains at the repository root.
 
 Preview from the repository root with `python -m http.server 4173 --bind 127.0.0.1`, then open `http://127.0.0.1:4173/website/`. Run `node tools/website/check-site.mjs` to check local links, or add `--online` to check support and installer URLs too. The [website guide](tools/website/README.md) covers deployment, old-URL redirects and optional installer preservation in GitHub Releases. The website workflow checks and packages files without deploying them.
 
