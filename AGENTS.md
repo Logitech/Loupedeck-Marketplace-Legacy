@@ -49,5 +49,6 @@ Rules:
   - Exception: `index.html` loads `marked` from jsDelivr.
 - HTTPS links only in `website/` and hand-written pages.
   - Generated listings may contain `http://` from plugin descriptions.
+- Favicon set lives in `assets/favicon/` (SVG, 32 px PNG, apple-touch icon). Use relative `<link>` tags. The site is served under a project-page prefix. The generator head template adds them to `marketplaces/v59/index.html`. `website/` and `signin/` keep their own icon.
 - Do not upload `tools/`, `working/` or installer binaries as website assets.
 - Details: `README.md`, `tools/website/README.md`.
