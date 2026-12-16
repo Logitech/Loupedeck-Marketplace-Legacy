@@ -282,7 +282,7 @@ function typeRank(type) {
 
 function renderPage({ marketplace, marketplaceId, records, hiddenCount, generatedAt }) {
   const title = marketplace.title ?? `Loupedeck Marketplace ${marketplaceId}`;
-  const softwareRange = marketplace.softwareRange ? ` for software ${marketplace.softwareRange}` : '';
+  const softwareRange = marketplace.softwareRange ? `software ${marketplace.softwareRange}` : 'Loupedeck software';
   const sections = groupByType(records);
   const filterButtons = renderFilterButtons(sections);
   const sectionHtml = [...sections.entries()].map(([type, typeRecords]) => renderSection(type, typeRecords)).join('\n\n');
@@ -296,6 +296,9 @@ function renderPage({ marketplace, marketplaceId, records, hiddenCount, generate
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>${escapeHtml(title)}</title>
+  <link rel="icon" href="../../assets/favicon/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="../../assets/favicon/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="../../assets/favicon/apple-touch-icon.png" />
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     body {
@@ -474,7 +477,7 @@ function renderPage({ marketplace, marketplaceId, records, hiddenCount, generate
 <body>
 <header>
   <h1>${escapeHtml(title)}</h1>
-  <p>Static archive of v5.9 marketplace packages${escapeHtml(softwareRange)}. Downloads are served from reviewed manifest links and do not require a Loupedeck account.</p>
+  <p>Static archive of Loupedeck Marketplace packages for ${escapeHtml(softwareRange)}. Downloads are served from reviewed manifest links and do not require a Loupedeck account.</p>
 </header>
 
 <div class="toolbar">
