@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Loupedeck Marketplace 5.9.x</title>
+  <title>Loupedeck Legacy Marketplace</title>
   <link rel="icon" href="../../assets/favicon/favicon.svg" type="image/svg+xml" />
   <link rel="icon" href="../../assets/favicon/favicon-32.png" sizes="32x32" type="image/png" />
   <link rel="apple-touch-icon" href="../../assets/favicon/apple-touch-icon.png" />
@@ -23,6 +23,7 @@
     header h1 { font-size: 1.6rem; color: #F0F0F0; }
     header p { color: #9E9CA0; margin-top: 6px; font-size: 0.9rem; line-height: 1.5; }
     header a { color: #BEA1FE; }
+    header .version { color: #BEA1FE; font-weight: 600; }
     .toolbar {
       padding: 20px 32px;
       display: flex;
@@ -82,15 +83,6 @@
     .title-wrap { min-width: 0; }
     .card-title { font-size: 1rem; font-weight: 600; color: #F0F0F0; overflow-wrap: anywhere; }
     .card-author { font-size: 0.8rem; color: #848287; margin-top: 3px; overflow-wrap: anywhere; }
-    .icon {
-      width: 44px;
-      height: 44px;
-      border-radius: 8px;
-      object-fit: cover;
-      background: #29282A;
-      border: 1px solid #4A484B;
-      flex: 0 0 auto;
-    }
     .badges { display: flex; gap: 6px; flex-wrap: wrap; }
     .badge {
       font-size: 0.7rem;
@@ -163,13 +155,9 @@
     }
     .hidden { display: none !important; }
     footer {
-      display: flex;
-      gap: 10px;
-      justify-content: center;
-      flex-wrap: wrap;
       text-align: center;
       padding: 32px;
-      color: #666468;
+      color: #9E9CA0;
       font-size: 0.8rem;
       border-top: 1px solid #4A484B;
     }
@@ -184,8 +172,8 @@
 </head>
 <body>
 <header>
-  <h1>Loupedeck Marketplace 5.9.x</h1>
-  <p>Static archive of Loupedeck Marketplace packages for software 5.9.x. Downloads are served from reviewed manifest links and do not require a Loupedeck account.</p>
+  <h1>Loupedeck Legacy Marketplace</h1>
+  <p>Archive of plugins, profiles and content packs for <span class="version">Loupedeck software 5.9.x</span>.</p>
 </header>
 
 <div class="toolbar">
@@ -209,7 +197,6 @@
             <div class="card-title">Ableton Live</div>
             <div class="card-author">Loupedeck</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/S_Wicon_Ableton_5eb5be3720.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Plugin</span> <span class="badge badge-ver">v6.0.1.545202</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-device">Loupedeck Live</span> <span class="badge badge-device">Loupedeck LiveS</span> <span class="badge badge-category">Audio</span></div>
         <div class="short-desc">Compose, record, arrange, mix, and master audio using Ableton Live 11.</div>
@@ -225,7 +212,6 @@
             <div class="card-title">AudioControl</div>
             <div class="card-author">insideGen</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Audio_Control_f082f27fb2.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Plugin</span> <span class="badge badge-ver">v1.0.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-device">Loupedeck CT</span></div>
         <div class="short-desc">Control Windows audio from your Loupedeck: volume adjusment, mute/unmute command, default device management, peak meter.</div>
@@ -242,7 +228,6 @@
             <div class="card-title">AWTRIX 3</div>
             <div class="card-author">Blueforcer</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/2/Awtrix3_256_8d9dfab67a.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Plugin</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-device">Loupedeck CT</span></div>
         <div class="short-desc">Offical AWTRIX 3 Plugin</div>
@@ -259,7 +244,6 @@
             <div class="card-title">Aximmetry</div>
             <div class="card-author">Aximmetry Technologies</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Aximmetry_256_a4657824bb.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Plugin</span> <span class="badge badge-ver">v1.0.1</span> <span class="badge badge-win">Win</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-device">Loupedeck Live</span></div>
         <div class="short-desc">Change cameras, adjust any property, or select any control board button of your Aximmetry scene from Loupedeck.</div>
@@ -276,7 +260,6 @@
             <div class="card-title">BirdDogCamControl</div>
             <div class="card-author">BirdDog</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Bird_Dog_Cam_Control_256_e79f611a06.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Plugin</span> <span class="badge badge-ver">v0.1</span> <span class="badge badge-win">Win</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-device">Loupedeck Live</span> <span class="badge badge-device">Loupedeck LiveS</span></div>
         <div class="short-desc">The BirdDog Loupedeck plugin is the perfect solution for professionals in the streaming and broadcasting industry.</div>
@@ -293,7 +276,6 @@
             <div class="card-title">BtcValue</div>
             <div class="card-author">zooooop</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Btc_Value_256_2476a02b92.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Plugin</span> <span class="badge badge-ver">v0.1</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-device">Loupedeck Live</span> <span class="badge badge-device">Loupedeck LiveS</span> <span class="badge badge-category">Productivity</span></div>
         <div class="short-desc">CryptoTracker for Loupedeck: Track cryptos (ETH, BTC, DOGE+) in real-time at your fingertips.</div>
@@ -310,7 +292,6 @@
             <div class="card-title">BZBGEAR</div>
             <div class="card-author">BZBGEAR</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Bzbgear_5d35978c23.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Plugin</span> <span class="badge badge-ver">v0.1.1</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span></div>
         <div class="short-desc">The BZBGEAR plugin works with BZBGEAR PTZ Cameras. It provides access to simple pan, tilt, and zoom controls.</div>
@@ -327,7 +308,6 @@
             <div class="card-title">Chromecast</div>
             <div class="card-author">Nicolai Roovers</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Chrome_Cast_2764d31560.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Plugin</span> <span class="badge badge-ver">v1.0.1</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-device">Loupedeck Live</span> <span class="badge badge-device">Loupedeck LiveS</span></div>
         <div class="short-desc">Cast online media and control you chromecast</div>
@@ -344,7 +324,6 @@
             <div class="card-title">Companion Plugin</div>
             <div class="card-author">oddbear</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Companion_06a604da8e.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Plugin</span> <span class="badge badge-ver">v0.2.6</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-device">Loupedeck Live</span></div>
         <div class="short-desc">Plugin for using Bitfocus Companion with the Loupedeck through the Companion Plugin API.</div>
@@ -361,7 +340,6 @@
             <div class="card-title">CorelDRAW</div>
             <div class="card-author">COREL</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Corel_Draw_256_6a5b7aa179.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Plugin</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-device">Loupedeck Live</span> <span class="badge badge-device">Loupedeck LiveS</span></div>
         <div class="short-desc">Your new shortcut to brillance –  speed up your workflows in CorelDRAW massively with this new plugin.</div>
@@ -378,7 +356,6 @@
             <div class="card-title">Discord</div>
             <div class="card-author">Loupedeck</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Discord_dce69c4497.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Plugin</span> <span class="badge badge-ver">v1.0.1.594490</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span></div>
         <div class="short-desc">Get full control over Discord.</div>
@@ -395,7 +372,6 @@
             <div class="card-title">DNLMidi</div>
             <div class="card-author">Danol</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/midi_1bb6c35cab.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Plugin</span> <span class="badge badge-ver">v1.0.0.4</span> <span class="badge badge-win">Win</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-device">Loupedeck Live</span> <span class="badge badge-device">Loupedeck LiveS</span> <span class="badge badge-category">Audio</span></div>
         <div class="short-desc">Plugin emulating Mackie Control MIDI control interface, providing decent integration out-of-the-box with most DAWs.</div>
@@ -412,7 +388,6 @@
             <div class="card-title">Elgato Control (Lights)</div>
             <div class="card-author">XeroxDev</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/icon_256_a9425e869d.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Plugin</span> <span class="badge badge-ver">v1.0.1</span> <span class="badge badge-win">Win</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-device">Loupedeck Live</span> <span class="badge badge-device">Loupedeck LiveS</span></div>
         <div class="short-desc">This Plugin allows you to control your elgato devices.</div>
@@ -429,7 +404,6 @@
             <div class="card-title">GoXlr Plugin</div>
             <div class="card-author">oddbear</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Go_Xlr_a64acb6656.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Plugin</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-device">Loupedeck Live</span> <span class="badge badge-device">Loupedeck LiveS</span> <span class="badge badge-category">Audio</span></div>
         <div class="short-desc">Plugin for the GoXLR to change profiles or set the routing states.</div>
@@ -446,7 +420,6 @@
             <div class="card-title">HazeOver Distraction Dimmer</div>
             <div class="card-author">Maxim Ananov</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Haze_Over_7b250c533c.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Plugin</span> <span class="badge badge-ver">v1.0.0</span> <span class="badge badge-mac">Mac OS</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-device">Loupedeck Live</span> <span class="badge badge-device">Loupedeck LiveS</span></div>
         <div class="short-desc">Control HazeOver dimming to reduce screen clutter and distractions with a turn of a knob.</div>
@@ -463,7 +436,6 @@
             <div class="card-title">Home Assistant Websocket</div>
             <div class="card-author">schmic</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Ha_5561b4c684.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Plugin</span> <span class="badge badge-ver">v0.6</span> <span class="badge badge-win">Win</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-device">Loupedeck Live</span> <span class="badge badge-device">Loupedeck LiveS</span> <span class="badge badge-category">Home Automation</span></div>
         <div class="short-desc">This plugin enables you to control various Home-Assitant entities with your Loupedeck.</div>
@@ -480,7 +452,6 @@
             <div class="card-title">IFTTT Webhooks</div>
             <div class="card-author">Dominik Werland</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Ifttt_256_c328878cdd.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Plugin</span> <span class="badge badge-ver">v1.0.1</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-device">Loupedeck Live</span> <span class="badge badge-device">Loupedeck LiveS</span></div>
         <div class="short-desc">Trigger your IFTTT Webhooks directly from your Loupedeck</div>
@@ -497,7 +468,6 @@
             <div class="card-title">Libre Hardware Monitor</div>
             <div class="card-author">NotADoctor99</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Libre_Hardware_Monitor_256_0e65d1b37d.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Plugin</span> <span class="badge badge-ver">v1.1</span> <span class="badge badge-win">Win</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-device">Loupedeck Live</span> <span class="badge badge-device">Loupedeck LiveS</span></div>
         <div class="short-desc">Shows the basic PC hardware parameters (CPU and GPU temperature, CPU, GPU and memory load, CPU power consumption, etc.)</div>
@@ -514,7 +484,6 @@
             <div class="card-title">Lightroom Classic</div>
             <div class="card-author">Loupedeck</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/S_Wicon_Lightroom_7c8be9e7ff.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Plugin</span> <span class="badge badge-ver">v6.0.1.545204</span> <span class="badge badge-mac">Mac OS</span> <span class="badge badge-win">Win</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-device">Loupedeck Live</span> <span class="badge badge-device">Loupedeck LiveS</span> <span class="badge badge-category">Image &amp; Photo</span></div>
         <div class="short-desc">Edit and fine-tune your photos with Adobe Lightroom Classic. The plugin offers intuitive access to commonly used actions and adjustments.</div>
@@ -531,7 +500,6 @@
             <div class="card-title">LumiaStream</div>
             <div class="card-author">Lumia Stream</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Lumia_Stream_256_710d8ce29a.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Plugin</span> <span class="badge badge-ver">v0.2</span> <span class="badge badge-win">Win</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-device">Loupedeck Live</span> <span class="badge badge-device">Loupedeck LiveS</span></div>
         <div class="short-desc">Control Lumia Stream from your Loupedeck with pre-made shortcuts ready to use!</div>
@@ -548,7 +516,6 @@
             <div class="card-title">Microsoft Teams</div>
             <div class="card-author">Martijn Smit</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Teams_Logo_c53fbbf167.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Plugin</span> <span class="badge badge-ver">v1.0.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-device">Loupedeck Live</span> <span class="badge badge-device">Loupedeck LiveS</span></div>
         <div class="short-desc">Control of your Microsoft Teams meetings with Loupedeck. Mute, camera toggle, blur background, reactions and more!</div>
@@ -565,7 +532,6 @@
             <div class="card-title">Mix It Up</div>
             <div class="card-author">Blazing Cacti LLC</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Mix_It_Up_256_6a6f867cb8.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Plugin</span> <span class="badge badge-ver">v0.3</span> <span class="badge badge-win">Win</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-device">Loupedeck Live</span> <span class="badge badge-device">Loupedeck LiveS</span></div>
         <div class="short-desc">Mix It Up: A top-tier stream bot with versatile tools for audience interaction, developed by a dedicated team of experts</div>
@@ -582,7 +548,6 @@
             <div class="card-title">MuteDeck for Zoom</div>
             <div class="card-author">Martijn Smit</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Mute_Deck_256_300fe2c27d.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Plugin</span> <span class="badge badge-ver">v5.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-device">Loupedeck Live</span></div>
         <div class="short-desc">Reduce meeting stress and mistakes. Never hear &quot;hey, you&#39;re on mute&quot; again.</div>
@@ -599,7 +564,6 @@
             <div class="card-title">Nanoleaf Control</div>
             <div class="card-author">XeroxDev</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Nanoleaf_Control_256_33124f5c09.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Plugin</span> <span class="badge badge-ver">v3.0.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-device">Loupedeck Live</span> <span class="badge badge-device">Loupedeck LiveS</span></div>
         <div class="short-desc">This Loupedeck Plugin allows you to control your Nanoleaf devices!</div>
@@ -616,7 +580,6 @@
             <div class="card-title">OBS Studio</div>
             <div class="card-author">Loupedeck</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Obs_Studio_06b120269b.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Plugin</span> <span class="badge badge-ver">v5.10.5</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span></div>
         <div class="short-desc">OBS Studio Plugin. Supports OBS Studio 28+ .</div>
@@ -633,7 +596,6 @@
             <div class="card-title">Photoshop</div>
             <div class="card-author">Loupedeck</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/S_Wicon_Photoshop_efdebd729f.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Plugin</span> <span class="badge badge-ver">v6.0.1.545207</span> <span class="badge badge-mac">Mac OS</span> <span class="badge badge-win">Win</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-device">Loupedeck Live</span> <span class="badge badge-device">Loupedeck LiveS</span> <span class="badge badge-category">Image &amp; Photo</span></div>
         <div class="short-desc">The plugin gives quick access to all tools, such as the main colors and foreground/background color wheels using the &quot;Hue Cube&quot;/HSB color map.</div>
@@ -650,7 +612,6 @@
             <div class="card-title">Pixera</div>
             <div class="card-author">AV Stumpfl GmbH  (Benni M.)</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Logo_PIXERA_triangles_black_Back_8cb0871af3.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Plugin</span> <span class="badge badge-ver">v1.0.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-device">Loupedeck Live</span> <span class="badge badge-device">Loupedeck LiveS</span> <span class="badge badge-category">Media</span></div>
         <div class="short-desc">This Plugin allows you to Remote Pixera and all Modules inside of Pixera Control.</div>
@@ -666,7 +627,6 @@
             <div class="card-title">PowerToys Plugin</div>
             <div class="card-author">oddbear</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Power_Toys_29b56d87c5.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Plugin</span> <span class="badge badge-ver">v1.0.4</span> <span class="badge badge-win">Win</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-device">Loupedeck Live</span></div>
         <div class="short-desc">Plugin for controlling Microsoft PowerToys.</div>
@@ -683,7 +643,6 @@
             <div class="card-title">PreSonus Revelator Plugin</div>
             <div class="card-author">oddbear</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Revelator_Io24_21a1f0ffc9.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Plugin</span> <span class="badge badge-ver">v1.0.1</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-device">Loupedeck Live</span> <span class="badge badge-device">Loupedeck LiveS</span> <span class="badge badge-category">Audio</span></div>
         <div class="short-desc">Plugin for controlling the PreSonus Revelator interfaces.</div>
@@ -700,7 +659,6 @@
             <div class="card-title">Razer Audio Mixer</div>
             <div class="card-author">Razer Inc.</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Icon256x256_17de5c9647.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Plugin</span> <span class="badge badge-ver">v1.0.1.1</span> <span class="badge badge-win">Win</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-device">Loupedeck Live</span> <span class="badge badge-device">Loupedeck +</span> <span class="badge badge-device">Loupedeck LiveS</span></div>
         <div class="short-desc">Allows you to control your Razer Audio Mixer and adjust settings found in Synapse</div>
@@ -717,7 +675,6 @@
             <div class="card-title">Razer Key Light Chroma</div>
             <div class="card-author">Razer Inc.</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Icon256x256_71e3f933c2.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Plugin</span> <span class="badge badge-ver">v1.0.1.2</span> <span class="badge badge-win">Win</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-device">Loupedeck Live</span> <span class="badge badge-device">Loupedeck +</span> <span class="badge badge-device">Loupedeck LiveS</span></div>
         <div class="short-desc">This plugin allows you to take control of your Razer Key Light Chroma to adjust the settings.</div>
@@ -734,7 +691,6 @@
             <div class="card-title">Razer Kiyo Pro Ultra</div>
             <div class="card-author">Razer Inc.</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Kiyo_Pro_Ultra_256_1065a229d4.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Plugin</span> <span class="badge badge-ver">v1.0.0.16</span> <span class="badge badge-win">Win</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-device">Loupedeck Live</span> <span class="badge badge-device">Loupedeck +</span> <span class="badge badge-device">Loupedeck LiveS</span></div>
         <div class="short-desc">Control your Razer Kiyo Pro Ultra through Synapse. This plugin does not support the New Razer Synapse Beta.</div>
@@ -751,7 +707,6 @@
             <div class="card-title">Razer Synapse Control</div>
             <div class="card-author">Razer Inc.</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Synapse_Control_256_5402be7b7f.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Plugin</span> <span class="badge badge-ver">v1.0.1.1</span> <span class="badge badge-win">Win</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-device">Loupedeck Live</span> <span class="badge badge-device">Loupedeck +</span> <span class="badge badge-device">Loupedeck LiveS</span></div>
         <div class="short-desc">This plugin allows you to take control of a range of Razer Peripherals.</div>
@@ -768,7 +723,6 @@
             <div class="card-title">SoundController</div>
             <div class="card-author">zer0deck</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Sound_Controller_256_432427f4aa.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Plugin</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-device">Loupedeck Live</span> <span class="badge badge-device">Loupedeck LiveS</span></div>
         <div class="short-desc">This Loupedeck Plugin allows you to control the the volume of individual applications in Windows.</div>
@@ -785,7 +739,6 @@
             <div class="card-title">Spotify Premium</div>
             <div class="card-author">Loupedeck</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Spotify_256_4950b1584a.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Plugin</span> <span class="badge badge-ver">v5.3</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-device">Loupedeck Live</span> <span class="badge badge-device">Loupedeck LiveS</span></div>
         <div class="short-desc">Plugin for controlling Spotify Premium.</div>
@@ -802,7 +755,6 @@
             <div class="card-title">Streamer.bot</div>
             <div class="card-author">XeroxDev</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/sblogo256_979457b8f1.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Plugin</span> <span class="badge badge-ver">v1.0.2</span> <span class="badge badge-win">Win</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-device">Loupedeck Live</span> <span class="badge badge-device">Loupedeck LiveS</span> <span class="badge badge-category">Streaming</span></div>
         <div class="short-desc">With this plugin you can execute actions on your Streamer.bot application.</div>
@@ -819,7 +771,6 @@
             <div class="card-title">Streamlabs Desktop</div>
             <div class="card-author">Logitech</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Streamlabs_256_5137f27ea8.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Plugin</span> <span class="badge badge-ver">v2.0.2</span> <span class="badge badge-win">Win</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-device">Loupedeck Live</span> <span class="badge badge-device">Loupedeck LiveS</span></div>
         <div class="short-desc">Control Streamlabs Desktop. This updated plugin features all necessary Streamlabs Desktop actions for easy streaming.</div>
@@ -836,7 +787,6 @@
             <div class="card-title">StreamTimer Controller</div>
             <div class="card-author">GhostlyTuna</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Stream_Timer_29e0cfda70.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Plugin</span> <span class="badge badge-ver">v1.0.1</span> <span class="badge badge-win">Win</span> <span class="badge badge-device">Loupedeck LiveS</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-device">Loupedeck Live</span> <span class="badge badge-category">Streaming</span></div>
         <div class="short-desc">A controller for the Streamtimer.io stream timer! Subathons, trains and other useful tools for live streamers.</div>
@@ -853,7 +803,6 @@
             <div class="card-title">TotalMix</div>
             <div class="card-author">Dominik Werland</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Total_Mix_256_27c3f64587.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Plugin</span> <span class="badge badge-ver">v1.8.1</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-device">Loupedeck Live</span> <span class="badge badge-device">Loupedeck +</span> <span class="badge badge-device">Loupedeck LiveS</span></div>
         <div class="short-desc">This plugin lets you control RME&#39;s audio interfaces that support the TotalMix FX control application from your Loupedeck</div>
@@ -870,7 +819,6 @@
             <div class="card-title">Twitch</div>
             <div class="card-author">Loupedeck</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Twitch_60002ee3e3.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Plugin</span> <span class="badge badge-ver">v5.10.4</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-device">Loupedeck Live</span> <span class="badge badge-device">Loupedeck +</span> <span class="badge badge-device">Loupedeck LiveS</span></div>
         <div class="short-desc">Control your Twitch channel directly from your Loupedeck console. Updated version.</div>
@@ -887,7 +835,6 @@
             <div class="card-title">Twitch Studio</div>
             <div class="card-author">Twitch</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/icon_2a9c362320.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Plugin</span> <span class="badge badge-ver">v0.1</span> <span class="badge badge-win">Win</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-device">Loupedeck Live</span> <span class="badge badge-device">Loupedeck LiveS</span> <span class="badge badge-category">Streaming</span></div>
         <div class="short-desc">A useful set of actions for managing your stream in Twitch Studio.</div>
@@ -903,7 +850,6 @@
             <div class="card-title">VLC media player</div>
             <div class="card-author">Ihor Kotvytskyi</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Vlc256_6f786fe9f1.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Plugin</span> <span class="badge badge-ver">v1.3.0</span> <span class="badge badge-mac">Mac OS</span> <span class="badge badge-win">Win</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-device">Loupedeck Live</span> <span class="badge badge-device">Loupedeck LiveS</span></div>
         <div class="short-desc">Plugin for remote control of VLC media player using Loupedeck consoles.</div>
@@ -920,7 +866,6 @@
             <div class="card-title">Voicemod</div>
             <div class="card-author">Voicemod S.L. (developed by XeroxDev)</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Voicemod_Logo_256x256_7caf2873a0.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Plugin</span> <span class="badge badge-ver">v1.0.1</span> <span class="badge badge-win">Win</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-device">Loupedeck Live</span> <span class="badge badge-device">Loupedeck LiveS</span> <span class="badge badge-category">Audio</span></div>
         <div class="short-desc">Voicemod features a variety of filters that change your voice in real-time - Loupedeck gives you instant, tactile control.</div>
@@ -937,7 +882,6 @@
             <div class="card-title">VolumeControl Plugin</div>
             <div class="card-author">oddbear</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Volume_Control_0d2c5eac20.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Plugin</span> <span class="badge badge-ver">v1.0.3</span> <span class="badge badge-win">Win</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-device">Loupedeck Live</span></div>
         <div class="short-desc">Plugin for controlling Windows audio volume and default device for input and output sources.</div>
@@ -954,7 +898,6 @@
             <div class="card-title">WinAudio</div>
             <div class="card-author">NotADoctor99</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Win_Audio_256_c0744313c8.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Plugin</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-device">Loupedeck Live</span> <span class="badge badge-device">Loupedeck +</span> <span class="badge badge-device">Loupedeck LiveS</span></div>
         <div class="short-desc">Adds features that are missing from the Loupedeck &quot;Volume Mixer&quot; control center</div>
@@ -971,7 +914,6 @@
             <div class="card-title">Windows Store Applications</div>
             <div class="card-author">NotADoctor99</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Metro_256_2a451090cd.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Plugin</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-device">Loupedeck Live</span> <span class="badge badge-device">Loupedeck +</span> <span class="badge badge-device">Loupedeck LiveS</span></div>
         <div class="short-desc">Easily launch Windows Store applications like Calculator, Notepad, Paint, Netflix, Skype or Affinity Photo.</div>
@@ -988,7 +930,6 @@
             <div class="card-title">WorldClock</div>
             <div class="card-author">Dominik Werland</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/World_Clock_256_bda465498f.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Plugin</span> <span class="badge badge-ver">v1.3.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-device">Loupedeck Live</span> <span class="badge badge-device">Loupedeck LiveS</span></div>
         <div class="short-desc">Display the local time and date in cities all around the world plus other time/date features</div>
@@ -1005,7 +946,6 @@
             <div class="card-title">Youtube Music Desktop</div>
             <div class="card-author">XeroxDev</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/icon_256_8f87483cdb.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Plugin</span> <span class="badge badge-ver">v1.0.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-device">Loupedeck Live</span> <span class="badge badge-device">Loupedeck LiveS</span> <span class="badge badge-category">Media</span></div>
         <div class="short-desc">This Plugin allows you to control the YouTube Music Desktop App.</div>
@@ -1028,7 +968,6 @@
             <div class="card-title">Ableton Live Profile</div>
             <div class="card-author">David Heartbreak</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/S_Wicon_Ableton_002562e555.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Profile</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-category">Audio</span></div>
         <div class="short-desc">This profile offers a large variety of actions for  editing and recording and also for controlling clips.</div>
@@ -1045,7 +984,6 @@
             <div class="card-title">Affinity Designer</div>
             <div class="card-author">Loupedeck</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/S_Wicon_Affinity_Designer_5be52dd535.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Profile</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-category">Design &amp; Graphic</span></div>
         <div class="short-desc">Includes preassigned icons from the SideshowFX sample pack.</div>
@@ -1062,7 +1000,6 @@
             <div class="card-title">Affinity Photo</div>
             <div class="card-author">Loupedeck</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/S_Wicon_Affinity_Photo_8e10d898ea.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Profile</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-category">Image &amp; Photo</span></div>
         <div class="short-desc">Includes preassigned icons from the SideshowFX sample pack.</div>
@@ -1079,7 +1016,6 @@
             <div class="card-title">Assetto Corsa Competizione</div>
             <div class="card-author">Logitech</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/ACC_4c5a73fa2c.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Profile</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span></div>
         <div class="short-desc">Profile for controlling Assetto Corsa Competizione</div>
@@ -1096,7 +1032,6 @@
             <div class="card-title">Audacity</div>
             <div class="card-author">Loupedeck</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Audacity_Logo_70f791128b.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Profile</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-category">Audio</span></div>
         <div class="short-desc">Gives you all the functionality offered by its default shortcuts.</div>
@@ -1112,7 +1047,6 @@
             <div class="card-title">Baldurs Gate 3 (Live S)</div>
             <div class="card-author">Loupedeck</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Baldursgate3_20icon_d373bc1060.ico" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Profile</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span></div>
         <div class="short-desc">This is a shortcut based profile for Baldurs Gate 3 and Loupedeck Live S</div>
@@ -1129,7 +1063,6 @@
             <div class="card-title">Baldurs Gate 3 (Live)</div>
             <div class="card-author">Loupedeck</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Baldursgate3_20icon_d69784d4d9.ico" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Profile</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span></div>
         <div class="short-desc">This is a shortcut based profile for Baldurs Gate 3 and Loupedeck Live</div>
@@ -1146,7 +1079,6 @@
             <div class="card-title">Blender</div>
             <div class="card-author">Keith O&#39;Donnel</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/S_Wicon_Blender_03a8a7d899.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Profile</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-category">3D &amp; Animation</span></div>
         <div class="short-desc">An easy to understand profile with about 70 recorded shortcuts. Actions are laid out in 4 workspaces. Views in Blender can be changed with CT&#39;s square buttons.</div>
@@ -1163,7 +1095,6 @@
             <div class="card-title">Cinema 4D</div>
             <div class="card-author">Jonathan Winbush</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/S_Wicon_Cinema4_D_db8ee16bdc.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Profile</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-category">3D &amp; Animation</span></div>
         <div class="short-desc">Get access to commonly used shortcuts, grouped into 5 workspaces, for Main controls, File Menu, Viewport, Render controls and Window menu.</div>
@@ -1180,7 +1111,6 @@
             <div class="card-title">Cinema Grade</div>
             <div class="card-author">Sascha Wyss</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Cinemagrade_4a9f475ce2.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Profile</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-mac">Mac OS</span></div>
         <div class="short-desc">Profile for Cinema Grade</div>
@@ -1197,7 +1127,6 @@
             <div class="card-title">Civilization 6 (Live S)</div>
             <div class="card-author">Loupedeck</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Civ6_20icon_a96b59f6ae.jpg" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Profile</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span></div>
         <div class="short-desc">This is a shortcut based profile for Civilization VI and Loupedeck Live S</div>
@@ -1214,7 +1143,6 @@
             <div class="card-title">Civilization 6 (Live)</div>
             <div class="card-author">Loupedeck</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Civ6_20icon_8ea4c4ba3e.jpg" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Profile</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span></div>
         <div class="short-desc">This is a shortcut based profile for Civilization VI and Loupedeck Live</div>
@@ -1231,7 +1159,6 @@
             <div class="card-title">Clip Studio Paint</div>
             <div class="card-author">Loupedeck</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/clip_studio_paint_37edd1da71.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Profile</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-category">Design &amp; Graphic</span></div>
         <div class="short-desc">With this profile you will able to adjust Brush Size and Opacity, or Zoom the Canvas, with a dial.</div>
@@ -1247,7 +1174,6 @@
             <div class="card-title">Cubase</div>
             <div class="card-author">Loupedeck</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/S_Wicon_Cubase_275508bdf2.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Profile</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-category">Audio</span></div>
         <div class="short-desc">With this profile, you will be able to access transport controls, editing actions and functions and views/windows.</div>
@@ -1264,7 +1190,6 @@
             <div class="card-title">Darktable</div>
             <div class="card-author">Loupedeck</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Darktable_3c7c9f6dd5.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Profile</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-device">Loupedeck Live</span> <span class="badge badge-category">Image &amp; Photo</span></div>
         <div class="short-desc">This profile allows easy access to shortcuts and photo 
@@ -1282,7 +1207,6 @@ editing functions and tools.</div>
             <div class="card-title">DaVinci Resolve</div>
             <div class="card-author">Loupedeck</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/S_Wicon_Resolve_64c46c0903.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Profile</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-category">Video</span></div>
         <div class="short-desc">Contains an extensive set of important editing functions, options for audio post and Fusion.</div>
@@ -1299,7 +1223,6 @@ editing functions and tools.</div>
             <div class="card-title">DaVinci Resolve</div>
             <div class="card-author">Loupedeck</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/S_Wicon_Resolve_570c89fd71.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Profile</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-mac">Mac OS</span> <span class="badge badge-device">Loupedeck Live</span> <span class="badge badge-category">Video</span></div>
         <div class="short-desc">Contains an extensive set of important editing functions, options for audio post and Fusion.</div>
@@ -1316,7 +1239,6 @@ editing functions and tools.</div>
             <div class="card-title">Euro Truck Simulator 2</div>
             <div class="card-author">Logitech</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/3e906724cee1dc40bf6f15b1b3a3969b_ee544c05c9.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Profile</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-device">Loupedeck Live</span> <span class="badge badge-device">Loupedeck LiveS</span></div>
         <div class="short-desc">Profile for controlling Euro Truck Simulator 2</div>
@@ -1333,7 +1255,6 @@ editing functions and tools.</div>
             <div class="card-title">Excel</div>
             <div class="card-author">Loupedeck</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/S_Wicon_MS_Excel_d0b43d3382.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Profile</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-category">Productivity</span></div>
         <div class="short-desc">Supports various tasks within and throughout Sheets.</div>
@@ -1350,7 +1271,6 @@ editing functions and tools.</div>
             <div class="card-title">Excire Foto 2024 (DE)</div>
             <div class="card-author">Joerg Knoerchen (Sensorgrafie)</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/2/ex_foto_logo_512x512_b5a1633264.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Profile</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span></div>
         <div class="short-desc">Navigieren Sie durch Ihre Galerie, schalten Sie zwischen Galerie- und Vorschaubildern um, bewerten Sie Ihre Fotos, öffnen Sie Suchdialoge, Einstellungen und Analytics (falls installiert)</div>
@@ -1367,7 +1287,6 @@ editing functions and tools.</div>
             <div class="card-title">Excire Foto 2024 (ENG)</div>
             <div class="card-author">Joerg Knoerchen (Sensorgrafie)</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/2/ex_foto_logo_512x512_b5a1633264.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Profile</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span></div>
         <div class="short-desc">Navigate your gallery, toggle gallery and preview views, rate your photos, open find and search dialogs, preferences and Analytics (if installed) easily</div>
@@ -1384,7 +1303,6 @@ editing functions and tools.</div>
             <div class="card-title">Figma</div>
             <div class="card-author">Loupedeck</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/S_Wicon_Figma_c4c8aebb17.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Profile</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-mac">Mac OS</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-category">Design &amp; Graphic</span></div>
         <div class="short-desc">Starter profile for those who want to streamline Figma workflows.</div>
@@ -1401,7 +1319,6 @@ editing functions and tools.</div>
             <div class="card-title">Filmora</div>
             <div class="card-author">Loupedeck</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/S_Wicon_filmora_cf4f7f1a3a.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Profile</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-category">Video</span></div>
         <div class="short-desc">A basic profile to speed up editing in Filmora.</div>
@@ -1418,7 +1335,6 @@ editing functions and tools.</div>
             <div class="card-title">Final Cut Pro</div>
             <div class="card-author">Loupedeck</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/S_Wicon_FCP_3ef279d0d6.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Profile</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-mac">Mac OS</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-category">Video</span></div>
         <div class="short-desc">A simplified version of Loupedeck&#39;s default profile for Final Cut Pro.</div>
@@ -1435,7 +1351,6 @@ editing functions and tools.</div>
             <div class="card-title">Final Cut Pro with CommandPost</div>
             <div class="card-author">Loupedeck</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/CP_FCP_0fd57fa7f0.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Profile</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-mac">Mac OS</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-category">Video</span></div>
         <div class="short-desc">An adaption of Loupedeck&#39;s default profile, triggering actions via the CommandPost plugin.</div>
@@ -1452,7 +1367,6 @@ editing functions and tools.</div>
             <div class="card-title">FreeCommander</div>
             <div class="card-author">Andreas Brauner</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/S_Wicon_Free_Commander_06439894ec.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Profile</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-category">Productivity</span></div>
         <div class="short-desc">All the useful shortcuts readily laid out for easy navigation in FreeCommander.</div>
@@ -1469,7 +1383,6 @@ editing functions and tools.</div>
             <div class="card-title">GarageBand</div>
             <div class="card-author">Loupedeck</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/S_Wicon_Garage_Band_eb8897c644.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Profile</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-mac">Mac OS</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-category">Audio</span></div>
         <div class="short-desc">Gives you all the functionality offered by its default shortcuts.</div>
@@ -1486,7 +1399,6 @@ editing functions and tools.</div>
             <div class="card-title">Gimp</div>
             <div class="card-author">Loupedeck</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/S_Wicon_GIMP_0ab0271cc3.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Profile</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-category">Image &amp; Photo</span></div>
         <div class="short-desc">Supports your workflow with actions for selection, opening palettes, accessing tools, handling layers and basic editing.</div>
@@ -1503,7 +1415,6 @@ editing functions and tools.</div>
             <div class="card-title">InDesign</div>
             <div class="card-author">Loupedeck</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/In_Design_b08f5d3900.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Profile</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-category">Design &amp; Graphic</span></div>
         <div class="short-desc">This profile allows easy access to shortcuts and tools. Helps to organize your Page layouts.</div>
@@ -1520,7 +1431,6 @@ editing functions and tools.</div>
             <div class="card-title">Insta360</div>
             <div class="card-author">Simon Stuart</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Insta_d85f69bb01.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Profile</span> <span class="badge badge-ver">v1</span> <span class="badge badge-mac">Mac OS</span> <span class="badge badge-device">Loupedeck Live</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-category">Video</span></div>
         <div class="short-desc">This Insta360 Studio profile for MacOS significantly speeds up 360 reframing and editing workflows.</div>
@@ -1537,7 +1447,6 @@ editing functions and tools.</div>
             <div class="card-title">Krita</div>
             <div class="card-author">Loupedeck</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Calligrakrita_base_a38dbe9eff.svg" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Profile</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-device">Loupedeck Live</span> <span class="badge badge-category">Design &amp; Graphic</span></div>
         <div class="short-desc">Using this profile, you can concentrate on painting while having dial adjustments and panel opening shortcuts at hand.</div>
@@ -1554,7 +1463,6 @@ editing functions and tools.</div>
             <div class="card-title">Lightroom CC</div>
             <div class="card-author">Simon Stuart</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Lightroom_CC_9a247b5f74.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Profile</span> <span class="badge badge-ver">v1.0.0</span> <span class="badge badge-mac">Mac OS</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-category">Image &amp; Photo</span></div>
         <div class="short-desc">This Adobe Lightroom CC Profile provides fundamental controls for the non-Classic version of Lightroom… without the need for any Plugins.</div>
@@ -1571,7 +1479,6 @@ editing functions and tools.</div>
             <div class="card-title">Logic Pro</div>
             <div class="card-author">Loupedeck</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/S_Wicon_Logic_b45d083d2c.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Profile</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-mac">Mac OS</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-category">Audio</span></div>
         <div class="short-desc">Get immediate access to transport controls and editing actions needed for an efficient workflow.</div>
@@ -1588,7 +1495,6 @@ editing functions and tools.</div>
             <div class="card-title">Luminar</div>
             <div class="card-author">Loupedeck</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/S_Wicon_Luminar_eac3ea8453.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Profile</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-category">Image &amp; Photo</span></div>
         <div class="short-desc">Make the most of the available shortcuts in Luminar.</div>
@@ -1605,7 +1511,6 @@ editing functions and tools.</div>
             <div class="card-title">Media Composer</div>
             <div class="card-author">Loupedeck</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/S_Wicon_Avid_MC_0280a72e98.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Profile</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-category">Video</span></div>
         <div class="short-desc">Access essential editing tools and controls.</div>
@@ -1622,7 +1527,6 @@ editing functions and tools.</div>
             <div class="card-title">Notion</div>
             <div class="card-author">Loupedeck</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/S_Wicon_Notion_e6b5eea593.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Profile</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-category">Productivity</span> <span class="badge badge-category">Utilities</span></div>
         <div class="short-desc">Style your text, shoot commands into Notion and bring up e.g. emojis with one button press.</div>
@@ -1639,7 +1543,6 @@ editing functions and tools.</div>
             <div class="card-title">Nuke</div>
             <div class="card-author">Loupedeck</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/nuke_122b25962e.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Profile</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-category">3D &amp; Animation</span></div>
         <div class="short-desc">Contains 3 workspaces for the Node Graph, Curve Editor, Rotoscopy and accessing Nodes (with icons).</div>
@@ -1656,7 +1559,6 @@ editing functions and tools.</div>
             <div class="card-title">Outlook</div>
             <div class="card-author">Loupedeck</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/S_Wicon_MS_Outlook_8acb434daa.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Profile</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-category">Productivity</span></div>
         <div class="short-desc">Allows scrolling through emails with a dial. Organize and control your Outlook with roughly 70 recorded shortcuts.</div>
@@ -1673,7 +1575,6 @@ editing functions and tools.</div>
             <div class="card-title">Photo Mechanic</div>
             <div class="card-author">Loupedeck</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/photomechanic6_f86defa793.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Profile</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-category">Image &amp; Photo</span></div>
         <div class="short-desc">Allows to quickly ingest, rate and export photos.</div>
@@ -1690,7 +1591,6 @@ editing functions and tools.</div>
             <div class="card-title">Photoshop Profile</div>
             <div class="card-author">Jenny Meißner</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/S_Wicon_Photoshop_7a10872947.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Profile</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-category">Image &amp; Photo</span></div>
         <div class="short-desc">A very simple profile with few macros. Meant for basic Retouching and Color Grading using Levels Adj. Layers.</div>
@@ -1707,7 +1607,6 @@ editing functions and tools.</div>
             <div class="card-title">PixInsight</div>
             <div class="card-author">Sascha Wyss</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Pix_Insight_S_Wicon_ce4f8aac3a.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Profile</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-mac">Mac OS</span></div>
         <div class="short-desc">This profile covers the entire PixInsight workflow, including stacking, linear and non-linear phases, and all relevant functions, processes, and scripts, all accessible with just one click.</div>
@@ -1724,7 +1623,6 @@ editing functions and tools.</div>
             <div class="card-title">PixInsight</div>
             <div class="card-author">Sascha Wyss</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Pix_Insight_S_Wicon_8ddcef77ad.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Profile</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span></div>
         <div class="short-desc">This profile covers the entire PixInsight workflow, including stacking, linear and non-linear phases, and all relevant functions, processes, and scripts, all accessible with just one click.</div>
@@ -1741,7 +1639,6 @@ editing functions and tools.</div>
             <div class="card-title">Power Director</div>
             <div class="card-author">Loupedeck</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/powerdirector_fc55e3437a.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Profile</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-category">Video</span></div>
         <div class="short-desc">This profile provides a complete set of default shortcuts to control your video editing with buttons and dials.</div>
@@ -1758,7 +1655,6 @@ editing functions and tools.</div>
             <div class="card-title">Powerpoint</div>
             <div class="card-author">Loupedeck</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Powerpoint_5b29754e22.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Profile</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-device">Loupedeck Live</span> <span class="badge badge-category">Productivity</span></div>
         <div class="short-desc">Edit and view your Powerpoint slides comfortably.</div>
@@ -1775,7 +1671,6 @@ editing functions and tools.</div>
             <div class="card-title">Premiere Pro</div>
             <div class="card-author">Eugene Afanasiev</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/S_Wicon_Premiere_0e9ac0d872.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Profile</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-category">Video</span></div>
         <div class="short-desc">An advanced profile that contains macros for technical purposes and repetetive tasks. 11 workspaces and cross links between pages.</div>
@@ -1792,7 +1687,6 @@ editing functions and tools.</div>
             <div class="card-title">Premiere Pro</div>
             <div class="card-author">Andreas Brauner</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/S_Wicon_Premiere_d4be5f33f0.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Profile</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-category">Video</span></div>
         <div class="short-desc">An advanced profile made by Loupedeck power user. In German. Contains 11 workspaces and cross links between pages.</div>
@@ -1809,7 +1703,6 @@ editing functions and tools.</div>
             <div class="card-title">PTZoptics</div>
             <div class="card-author">PTZOptics</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/9724_ptz_optics_logo_8239059a5f.jpg" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Profile</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-category">Camera Control</span></div>
         <div class="short-desc">A MIDI based profile to control PTZOptics cameras.</div>
@@ -1826,7 +1719,6 @@ editing functions and tools.</div>
             <div class="card-title">QLab</div>
             <div class="card-author">ProjectileObjects</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/QLAB_731ec8b0f3.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Profile</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-mac">Mac OS</span></div>
         <div class="short-desc">AppleScript based profile for QLab</div>
@@ -1843,7 +1735,6 @@ editing functions and tools.</div>
             <div class="card-title">Reaper</div>
             <div class="card-author">Loupedeck</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/S_Wicon_Reaper_a273aeb1f1.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Profile</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-category">Audio</span></div>
         <div class="short-desc">Easy access 
@@ -1861,7 +1752,6 @@ quicker.</div>
             <div class="card-title">Reason</div>
             <div class="card-author">Daddy Long Les</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/S_Wicon_Reason_2717a92d96.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Profile</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-mac">Mac OS</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-category">Audio</span></div>
         <div class="short-desc">11 dial functions and over 30 press actions grouped into 3 workspaces.</div>
@@ -1878,7 +1768,6 @@ quicker.</div>
             <div class="card-title">RX 9</div>
             <div class="card-author">Loupedeck</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/S_Wicon_RX_9_dccf0cbf3a.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Profile</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-mac">Mac OS</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-category">Audio</span></div>
         <div class="short-desc">Gets you immediate access to transport controls and editing actions needed for an efficient workflow.</div>
@@ -1895,7 +1784,6 @@ quicker.</div>
             <div class="card-title">Serato DJ Pro</div>
             <div class="card-author">Loupedeck</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/S_Wicon_Serato_f3e481e134.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Profile</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-category">Audio</span></div>
         <div class="short-desc">Mix and produce music with the Serato DJ Pro custom profile.</div>
@@ -1912,7 +1800,6 @@ quicker.</div>
             <div class="card-title">Slack</div>
             <div class="card-author">Loupedeck</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Slack_5bd750681d.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Profile</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-device">Loupedeck Live</span> <span class="badge badge-category">Communication</span></div>
         <div class="short-desc">Control your Slack channels and chats comfortably with Loupedeck.</div>
@@ -1929,7 +1816,6 @@ quicker.</div>
             <div class="card-title">Star Citizen</div>
             <div class="card-author">SaltEMike</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/star_citizen_icon_146095_eefe5d89e3.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Profile</span> <span class="badge badge-ver">v3.23</span> <span class="badge badge-win">Win</span> <span class="badge badge-device">Loupedeck LiveS</span></div>
         <div class="short-desc">Star Citizen profile by SaltEMike</div>
@@ -1946,7 +1832,6 @@ quicker.</div>
             <div class="card-title">StudioOne</div>
             <div class="card-author">Presonus Software Ltd</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/S_Wicon_Studio_One_5a51d422db.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Profile</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-category">Audio</span></div>
         <div class="short-desc">Streamline Studio One&#39;s one-window workflow even further with the help of this custom profile.</div>
@@ -1963,7 +1848,6 @@ quicker.</div>
             <div class="card-title">Substance 3D Painter</div>
             <div class="card-author">Loupedeck</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Substance_Painter_67599971bc.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Profile</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-category">3D &amp; Animation</span></div>
         <div class="short-desc">Get precision control over your 3D Painting and Texturing.</div>
@@ -1980,7 +1864,6 @@ quicker.</div>
             <div class="card-title">Tower</div>
             <div class="card-author">Loupedeck</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/S_Wicon_git_tower_30d2029df9.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Profile</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-mac">Mac OS</span> <span class="badge badge-device">Loupedeck Live</span> <span class="badge badge-category">Developer Tools</span></div>
         <div class="short-desc">A minimalistic profile with 13 clearly named Shortcut functions to be used in Tower Git Client.</div>
@@ -1997,7 +1880,6 @@ quicker.</div>
             <div class="card-title">Vegas Pro</div>
             <div class="card-author">Loupedeck</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/S_Wicon_Vegas_420f5de32a.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Profile</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-category">Video</span></div>
         <div class="short-desc">This profile contains 3 workspaces for Editing, Audio tasks and Accessing different Windows in Vegas Pro.</div>
@@ -2014,7 +1896,6 @@ quicker.</div>
             <div class="card-title">Visual Studio Code</div>
             <div class="card-author">Loupedeck</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/S_Wicon_Visual_Code_029d316c7e.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Profile</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-mac">Mac OS</span> <span class="badge badge-device">Loupedeck Live</span></div>
         <div class="short-desc">Visual Studio Code profile for software developers. Profile contains actions for editing, editor navigation, preferences, debugging etc.</div>
@@ -2031,7 +1912,6 @@ quicker.</div>
             <div class="card-title">World of Warcraft by Frostadamus</div>
             <div class="card-author">Frostadamus</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/6/9/world_3638625c9c.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Profile</span> <span class="badge badge-ver">v1.0.8882.35184</span> <span class="badge badge-win">Win</span> <span class="badge badge-device">Loupedeck LiveS</span> <span class="badge badge-device">Loupedeck Live</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-category">Gaming</span></div>
         <div class="short-desc">A profile to control World of Warcraft by Frostadamus.</div>
@@ -2048,7 +1928,6 @@ quicker.</div>
             <div class="card-title">ZBrush</div>
             <div class="card-author">Loupedeck</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/S_Wicon_Z_Brush_e71e6a89ea.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Profile</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span> <span class="badge badge-device">Loupedeck CT</span> <span class="badge badge-category">3D &amp; Animation</span></div>
         <div class="short-desc">This profile serves as a good starting point for your own customised profile for your own workflow.</div>
@@ -2071,7 +1950,6 @@ quicker.</div>
             <div class="card-title">Ableton Live Icon Sampler</div>
             <div class="card-author">SideshowFX</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Sideshow_FX_icon_1cb0d5c195.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Icon Library</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span></div>
         <div class="short-desc">50 Ableton Live icons for you to use when creating your own Loupedeck profiles.</div>
@@ -2088,7 +1966,6 @@ quicker.</div>
             <div class="card-title">Access 365 Icon Sample</div>
             <div class="card-author">VIVRE-MOTION</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Vivre_Motion_icon_94a9efd22d.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Icon Library</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span></div>
         <div class="short-desc">50 Microsoft Access 365 Ribbon Menu Sample Pack Icons</div>
@@ -2105,7 +1982,6 @@ quicker.</div>
             <div class="card-title">Affinity Designer Icon Sampler</div>
             <div class="card-author">SideshowFX</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Sideshow_FX_icon_3d573e13ae.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Icon Library</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span></div>
         <div class="short-desc">60 Affinity Designer icons for you to use when creating your own Loupedeck profiles.</div>
@@ -2122,7 +1998,6 @@ quicker.</div>
             <div class="card-title">Affinity Photo Icon Sampler</div>
             <div class="card-author">SideshowFX</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Sideshow_FX_icon_2162d1cea7.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Icon Library</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span></div>
         <div class="short-desc">60 Affinity Photo icons for you to use when creating your own Loupedeck profiles.</div>
@@ -2139,7 +2014,6 @@ quicker.</div>
             <div class="card-title">After Effects Icon Sampler</div>
             <div class="card-author">SideshowFX</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Sideshow_FX_icon_e49de883c9.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Icon Library</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span></div>
         <div class="short-desc">80 After Effects icons for you to use when creating your own Loupedeck profiles.</div>
@@ -2156,7 +2030,6 @@ quicker.</div>
             <div class="card-title">Animated GIF Icon Sample</div>
             <div class="card-author">VIVRE-MOTION</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Vivre_Motion_icon_d292552c34.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Icon Library</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span></div>
         <div class="short-desc">48 Exciting animated GIF icons which bring movement to the Loupedeck.</div>
@@ -2173,7 +2046,6 @@ quicker.</div>
             <div class="card-title">Animated Teams 3D Emojis Icon Sample</div>
             <div class="card-author">VIVRE-MOTION</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Vivre_Motion_icon_ff98c534d7.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Icon Library</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span> <span class="badge badge-category">Communication</span></div>
         <div class="short-desc">50 Microsoft Teams 3D Animated Chat Emojis Sample Pack Icons</div>
@@ -2190,7 +2062,6 @@ quicker.</div>
             <div class="card-title">Arrows Icon Sample</div>
             <div class="card-author">VIVRE-MOTION</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Vivre_Motion_icon_2c334e9c40.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Icon Library</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span></div>
         <div class="short-desc">52 Sample arrows for each direction in 90° steps.</div>
@@ -2207,7 +2078,6 @@ quicker.</div>
             <div class="card-title">Audition Icon Sampler</div>
             <div class="card-author">SideshowFX</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Sideshow_FX_icon_9097ec0366.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Icon Library</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span></div>
         <div class="short-desc">50 Audition icons for you to use when creating your own Loupedeck profiles.</div>
@@ -2224,7 +2094,6 @@ quicker.</div>
             <div class="card-title">Avid Media Composer Icon Sampler</div>
             <div class="card-author">SideshowFX</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Sideshow_FX_icon_b6cf953f48.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Icon Library</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span></div>
         <div class="short-desc">60 Avid Media Composer icons for you to use when creating your own Loupedeck profiles.</div>
@@ -2241,7 +2110,6 @@ quicker.</div>
             <div class="card-title">Award Streaming Icons</div>
             <div class="card-author">SideshowFX</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Sideshow_FX_icon_e2dde86576.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Icon Library</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span></div>
         <div class="short-desc">120 Streaming and General Use icons for you to use when creating your own Loupedeck profiles.</div>
@@ -2258,7 +2126,6 @@ quicker.</div>
             <div class="card-title">Background &amp; Object Icons Sampler</div>
             <div class="card-author">SideshowFX</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Sideshow_FX_icon_494605366f.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Icon Library</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span></div>
         <div class="short-desc">50 Generic Icons for you to use when creating your own Loupedeck profiles. Included are 30 static icons and 20 animated icons (looping gifs).</div>
@@ -2275,7 +2142,6 @@ quicker.</div>
             <div class="card-title">Black and White Icons</div>
             <div class="card-author">OWN3D</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/brandimagelogo_57bf277a24.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Icon Library</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span></div>
         <div class="short-desc">188 high-quality Loupedeck icons for every use case</div>
@@ -2292,7 +2158,6 @@ quicker.</div>
             <div class="card-title">Blade Streaming Icons</div>
             <div class="card-author">SideshowFX</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Sideshow_FX_icon_63dba2caaa.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Icon Library</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span></div>
         <div class="short-desc">120 Streaming and General Use icons for you to use when creating your own Loupedeck profiles.</div>
@@ -2309,7 +2174,6 @@ quicker.</div>
             <div class="card-title">Blender Icon Sampler</div>
             <div class="card-author">SideshowFX</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Sideshow_FX_icon_ddbd6e3aba.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Icon Library</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span></div>
         <div class="short-desc">60 Blender icons for you to use when creating your own Loupedeck profiles.</div>
@@ -2326,7 +2190,6 @@ quicker.</div>
             <div class="card-title">Capture One Icon Sampler</div>
             <div class="card-author">SideshowFX</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Sideshow_FX_icon_9d8f63b1b3.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Icon Library</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span></div>
         <div class="short-desc">60 Capture One icons for you to use when creating your own Loupedeck profiles.</div>
@@ -2343,7 +2206,6 @@ quicker.</div>
             <div class="card-title">Car Dashboard</div>
             <div class="card-author">VIVRE-MOTION</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Vivre_Motion_icon_a78be6b53d.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Icon Library</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span></div>
         <div class="short-desc">40 Car Interior Dashboard Symbols for Racing und Driving Simulator.</div>
@@ -2360,7 +2222,6 @@ quicker.</div>
             <div class="card-title">Cinema 4D Icon Sampler</div>
             <div class="card-author">SideshowFX</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Sideshow_FX_icon_85c48334b8.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Icon Library</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span></div>
         <div class="short-desc">70 Cinema 4D icons for you to use when creating your own Loupedeck profiles.</div>
@@ -2377,7 +2238,6 @@ quicker.</div>
             <div class="card-title">Color Matrix Areas</div>
             <div class="card-author">VIVRE-MOTION</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Vivre_Motion_icon_e97a93a940.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Icon Library</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span></div>
         <div class="short-desc">32 Color-calibrated areas of the vivre-motion DNA Color Matrix to create additional icons in the same color scheme.</div>
@@ -2394,7 +2254,6 @@ quicker.</div>
             <div class="card-title">Counter-Strike 2 Icons</div>
             <div class="card-author">VIVRE-MOTION</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Vivre_Motion_icon_06f95842f2.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Icon Library</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span></div>
         <div class="short-desc">Counter-Strike 2 Icon Sample Pack</div>
@@ -2411,7 +2270,6 @@ quicker.</div>
             <div class="card-title">Country Flags Icon Sample</div>
             <div class="card-author">VIVRE-MOTION</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Vivre_Motion_icon_a06f0fe2ae.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Icon Library</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span></div>
         <div class="short-desc">50 Country Flags Sample Pack Icons 
@@ -2429,7 +2287,6 @@ The Complete Package are available @ VIVRE-MOTION</div>
             <div class="card-title">Cubase Icon Sampler</div>
             <div class="card-author">SideshowFX</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Sideshow_FX_icon_586ad962c9.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Icon Library</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span></div>
         <div class="short-desc">60 Cubase icons for you to use when creating your own Loupedeck profiles.</div>
@@ -2446,7 +2303,6 @@ The Complete Package are available @ VIVRE-MOTION</div>
             <div class="card-title">Davinci Resolve Icon Sampler</div>
             <div class="card-author">SideshowFX</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Sideshow_FX_icon_ec2fd03c2d.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Icon Library</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span></div>
         <div class="short-desc">70 Davinci Resolve icons for you to use when creating your own Loupedeck profiles.</div>
@@ -2463,7 +2319,6 @@ The Complete Package are available @ VIVRE-MOTION</div>
             <div class="card-title">Dial Strips Icon Sample</div>
             <div class="card-author">VIVRE-MOTION</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Vivre_Motion_icon_3091693732.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Icon Library</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span></div>
         <div class="short-desc">30 Windows 11 and Office System Dial Strips Icons Sample Pack for maximum Control over your Workflow.</div>
@@ -2480,7 +2335,6 @@ The Complete Package are available @ VIVRE-MOTION</div>
             <div class="card-title">Farming Simulator 19-22</div>
             <div class="card-author">iConCity</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/i_Con_City_icon_0c495d7808.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Icon Library</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span></div>
         <div class="short-desc">In this sample pack we have a few key icons required for everyday duties while down on  the farm.</div>
@@ -2497,7 +2351,6 @@ The Complete Package are available @ VIVRE-MOTION</div>
             <div class="card-title">File Format Icon Sample</div>
             <div class="card-author">VIVRE-MOTION</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Vivre_Motion_icon_43b52989dd.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Icon Library</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span> <span class="badge badge-category">Productivity</span></div>
         <div class="short-desc">23 File Format Icon Sample Pack like ZIP, Excel, Batch, Illustrator, PDF and many more…</div>
@@ -2514,7 +2367,6 @@ The Complete Package are available @ VIVRE-MOTION</div>
             <div class="card-title">Final Cut Pro Icon Sampler</div>
             <div class="card-author">SideshowFX</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Sideshow_FX_icon_b94dbbefe4.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Icon Library</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span></div>
         <div class="short-desc">70 Final Cut icons for you to use when creating your own Loupedeck profiles.</div>
@@ -2531,7 +2383,6 @@ The Complete Package are available @ VIVRE-MOTION</div>
             <div class="card-title">Flight Sim</div>
             <div class="card-author">VIVRE-MOTION</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Vivre_Motion_icon_d986d86e1e.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Icon Library</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span></div>
         <div class="short-desc">100 Cockpit and Interface Sample Pack Icons for your Microsoft Flight Simulator.
@@ -2549,7 +2400,6 @@ The Complete Package are available @ VIVRE-MOTION</div>
             <div class="card-title">Food &amp; Fruits</div>
             <div class="card-author">VIVRE-MOTION</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Vivre_Motion_icon_a0eb9ff73c.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Icon Library</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span></div>
         <div class="short-desc">50 Sample Icons of different fruits, drinks, vegetables, salad, food, desserts, candies, and much more.</div>
@@ -2566,7 +2416,6 @@ The Complete Package are available @ VIVRE-MOTION</div>
             <div class="card-title">GlitchPro Icons</div>
             <div class="card-author">OWN3D</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/brandimagelogo_a58e34c4bd.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Icon Library</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span></div>
         <div class="short-desc">188 high-quality Loupedeck icons for every use case</div>
@@ -2583,7 +2432,6 @@ The Complete Package are available @ VIVRE-MOTION</div>
             <div class="card-title">Green Aura</div>
             <div class="card-author">iConCity</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/i_Con_City_icon_cb2873eae2.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Icon Library</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span></div>
         <div class="short-desc">Make your Loupedeck shine with these .gif animated icons set.</div>
@@ -2600,7 +2448,6 @@ The Complete Package are available @ VIVRE-MOTION</div>
             <div class="card-title">GTA V Hotkeys sample</div>
             <div class="card-author">VIVRE-MOTION</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Vivre_Motion_icon_b0e339b037.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Icon Library</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span></div>
         <div class="short-desc">GTA V Hotkeys sample</div>
@@ -2617,7 +2464,6 @@ The Complete Package are available @ VIVRE-MOTION</div>
             <div class="card-title">Illustrator Icon Sampler</div>
             <div class="card-author">SideshowFX</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Sideshow_FX_icon_fba65d45b9.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Icon Library</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span></div>
         <div class="short-desc">60 Illustrator icons for you to use when creating your own Loupedeck profiles.</div>
@@ -2634,7 +2480,6 @@ The Complete Package are available @ VIVRE-MOTION</div>
             <div class="card-title">KEYBOARD LAYOUT Icon Sample</div>
             <div class="card-author">VIVRE-MOTION</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Vivre_Motion_icon_bb3bc1c673.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Icon Library</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span></div>
         <div class="short-desc">109 KEYBOARD LAYOUT KeyCap Label Icons Sample Pack to emulate a full QUERTY/QUERTZ Computer Keyboard.</div>
@@ -2651,7 +2496,6 @@ The Complete Package are available @ VIVRE-MOTION</div>
             <div class="card-title">Lightroom Classic Icon Sampler</div>
             <div class="card-author">SideshowFX</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Sideshow_FX_icon_55b3a7f6bb.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Icon Library</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span></div>
         <div class="short-desc">70 Lightroom Classic icons for you to use when creating your own Loupedeck profiles.</div>
@@ -2668,7 +2512,6 @@ The Complete Package are available @ VIVRE-MOTION</div>
             <div class="card-title">Loupedeck Creativity Icons</div>
             <div class="card-author">Loupedeck</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Loupedeck_icon_482edfe920.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Icon Library</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span></div>
         <div class="short-desc">Default icon pack designed for photo and video editing by Loupedeck (in material icon style).</div>
@@ -2685,7 +2528,6 @@ The Complete Package are available @ VIVRE-MOTION</div>
             <div class="card-title">Loupedeck General Icons</div>
             <div class="card-author">Loupedeck</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Loupedeck_icon_58fe4725de.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Icon Library</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span></div>
         <div class="short-desc">Default icon pack for general use by Loupedeck (in material icon style).</div>
@@ -2702,7 +2544,6 @@ The Complete Package are available @ VIVRE-MOTION</div>
             <div class="card-title">Loupedeck Media Icons</div>
             <div class="card-author">Loupedeck</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Loupedeck_icon_d44748a17e.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Icon Library</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span></div>
         <div class="short-desc">Default icon pack for generic media use by Loupedeck (in material icon style).</div>
@@ -2719,7 +2560,6 @@ The Complete Package are available @ VIVRE-MOTION</div>
             <div class="card-title">Loupedeck Text Background Icons</div>
             <div class="card-author">Loupedeck</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Loupedeck_icon_513d2623c7.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Icon Library</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span></div>
         <div class="short-desc">Loupedeck Background Icons prior to version 5.4</div>
@@ -2736,7 +2576,6 @@ The Complete Package are available @ VIVRE-MOTION</div>
             <div class="card-title">Microsoft Excel Icon Sampler</div>
             <div class="card-author">SideshowFX</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Sideshow_FX_icon_384d8995f1.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Icon Library</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span></div>
         <div class="short-desc">60 Microsoft Excel icons for you to use when creating your own Loupedeck profiles.</div>
@@ -2753,7 +2592,6 @@ The Complete Package are available @ VIVRE-MOTION</div>
             <div class="card-title">Microsoft PowerPoint Icon Sampler</div>
             <div class="card-author">SideshowFX</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Sideshow_FX_icon_16b0e9ec88.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Icon Library</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span></div>
         <div class="short-desc">60 Microsoft PowerPoint icons for you to use when creating your own Loupedeck profiles.</div>
@@ -2770,7 +2608,6 @@ The Complete Package are available @ VIVRE-MOTION</div>
             <div class="card-title">Microsoft Word Icon Sampler</div>
             <div class="card-author">SideshowFX</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Sideshow_FX_icon_5bf44f4b41.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Icon Library</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span></div>
         <div class="short-desc">60 Microsoft Word icons for you to use when creating your own Loupedeck profiles.</div>
@@ -2787,7 +2624,6 @@ The Complete Package are available @ VIVRE-MOTION</div>
             <div class="card-title">MS Flight Sim 2020</div>
             <div class="card-author">iConCity</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/i_Con_City_icon_8420b1e71a.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Icon Library</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span></div>
         <div class="short-desc">In this sample pack we offer a feel for what is available for M/soft Flight Simulator 2020.</div>
@@ -2804,7 +2640,6 @@ The Complete Package are available @ VIVRE-MOTION</div>
             <div class="card-title">Music Notes Sample</div>
             <div class="card-author">VIVRE-MOTION</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Vivre_Motion_icon_3f67757cef.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Icon Library</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span> <span class="badge badge-category">Audio</span></div>
         <div class="short-desc">30 Musical Notes Keys Sample Pack Icons to optimize your Workflow</div>
@@ -2821,7 +2656,6 @@ The Complete Package are available @ VIVRE-MOTION</div>
             <div class="card-title">Neon Streaming Icons</div>
             <div class="card-author">SideshowFX</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Sideshow_FX_icon_14d2bda722.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Icon Library</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span></div>
         <div class="short-desc">120 Streaming and General Use icons for you to use when creating your own Loupedeck profiles.</div>
@@ -2838,7 +2672,6 @@ The Complete Package are available @ VIVRE-MOTION</div>
             <div class="card-title">Number Styles</div>
             <div class="card-author">VIVRE-MOTION</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Vivre_Motion_icon_d7c96a71ad.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Icon Library</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span></div>
         <div class="short-desc">Collection of different Number Count Styles</div>
@@ -2855,7 +2688,6 @@ The Complete Package are available @ VIVRE-MOTION</div>
             <div class="card-title">OneNote 365 Icon Sample</div>
             <div class="card-author">VIVRE-MOTION</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Vivre_Motion_icon_de2c4c13d6.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Icon Library</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span></div>
         <div class="short-desc">50 Microsoft OneNote 365 Ribbon Menu Sample Pack Icons</div>
@@ -2872,7 +2704,6 @@ The Complete Package are available @ VIVRE-MOTION</div>
             <div class="card-title">Outlook 365 Icon Sample</div>
             <div class="card-author">VIVRE-MOTION</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Vivre_Motion_icon_95ee80fa88.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Icon Library</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span></div>
         <div class="short-desc">50 Microsoft Outlook 365 Ribbon Menu Sample Pack Icons</div>
@@ -2889,7 +2720,6 @@ The Complete Package are available @ VIVRE-MOTION</div>
             <div class="card-title">Pattern Icon Pack</div>
             <div class="card-author">VIVRE-MOTION</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Vivre_Motion_icon_ca6ccbf064.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Icon Library</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span></div>
         <div class="short-desc">296 Abstract and Organic Pattern Sample Pack Icons.</div>
@@ -2906,7 +2736,6 @@ The Complete Package are available @ VIVRE-MOTION</div>
             <div class="card-title">Photoshop Icon Sampler</div>
             <div class="card-author">SideshowFX</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Sideshow_FX_icon_4e375b136c.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Icon Library</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span></div>
         <div class="short-desc">70 free Photoshop icons for you to use when creating your own Loupedeck profiles.</div>
@@ -2923,7 +2752,6 @@ The Complete Package are available @ VIVRE-MOTION</div>
             <div class="card-title">Pokémon GO Icon Sample</div>
             <div class="card-author">VIVRE-MOTION</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Vivre_Motion_icon_2541107d90.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Icon Library</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span></div>
         <div class="short-desc">30 Pokémon GO Sample Pack Icons</div>
@@ -2940,7 +2768,6 @@ The Complete Package are available @ VIVRE-MOTION</div>
             <div class="card-title">Premiere Pro Icon Sampler</div>
             <div class="card-author">SideshowFX</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Sideshow_FX_icon_d4e645af0b.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Icon Library</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span></div>
         <div class="short-desc">80 Premiere Pro icons for you to use when creating your own Loupedeck profiles.</div>
@@ -2957,7 +2784,6 @@ The Complete Package are available @ VIVRE-MOTION</div>
             <div class="card-title">Productivity</div>
             <div class="card-author">iConCity</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/i_Con_City_icon_5f17ec00e6.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Icon Library</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span></div>
         <div class="short-desc">Making your office life easier by having meeting controls on hand!</div>
@@ -2974,7 +2800,6 @@ The Complete Package are available @ VIVRE-MOTION</div>
             <div class="card-title">Project 365 Icon Sample</div>
             <div class="card-author">VIVRE-MOTION</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Vivre_Motion_icon_887bfba1c4.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Icon Library</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span></div>
         <div class="short-desc">50 Microsoft Project 365 Ribbon Menu Sample Pack Icons</div>
@@ -2991,7 +2816,6 @@ The Complete Package are available @ VIVRE-MOTION</div>
             <div class="card-title">Relic Streaming Icons</div>
             <div class="card-author">SideshowFX</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Sideshow_FX_icon_b8ed2bcf3c.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Icon Library</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span></div>
         <div class="short-desc">120 Streaming and General Use icons for you to use when creating your own Loupedeck profiles.</div>
@@ -3008,7 +2832,6 @@ The Complete Package are available @ VIVRE-MOTION</div>
             <div class="card-title">Sim Racer</div>
             <div class="card-author">iConCity</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/i_Con_City_icon_25f5c460d3.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Icon Library</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span></div>
         <div class="short-desc">Compatible with most popular Sim Racing Games on the market today.</div>
@@ -3025,7 +2848,6 @@ The Complete Package are available @ VIVRE-MOTION</div>
             <div class="card-title">Smart Home Icon Sample</div>
             <div class="card-author">VIVRE-MOTION</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Vivre_Motion_icon_8e7fe3e7a9.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Icon Library</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span></div>
         <div class="short-desc">40 SMART HOME Icons Sample Pack for all smart devices and lamps in your environment.</div>
@@ -3042,7 +2864,6 @@ The Complete Package are available @ VIVRE-MOTION</div>
             <div class="card-title">Smart Switch Icons</div>
             <div class="card-author">VIVRE-MOTION</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Vivre_Motion_icon_b85b8bddd0.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Icon Library</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span></div>
         <div class="short-desc">100+ Simplified Geometric Shapes and Indicators to label Yourself for a clean Setup.
@@ -3060,7 +2881,6 @@ The Complete Package are available @ VIVRE-MOTION</div>
             <div class="card-title">Star Citizen mining icons</div>
             <div class="card-author">iConCity</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/i_Con_City_icon_11b7a76299.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Icon Library</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span></div>
         <div class="short-desc">This sample pack covers Mining within the game.</div>
@@ -3077,7 +2897,6 @@ The Complete Package are available @ VIVRE-MOTION</div>
             <div class="card-title">Streamers-Everydays</div>
             <div class="card-author">iConCity</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/i_Con_City_icon_0937c40e98.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Icon Library</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span></div>
         <div class="short-desc">Make your Loupedeck shine with these .gif animated icons sets.</div>
@@ -3094,7 +2913,6 @@ The Complete Package are available @ VIVRE-MOTION</div>
             <div class="card-title">Superhero Streaming Icons</div>
             <div class="card-author">SideshowFX</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Sideshow_FX_icon_f1b7f6e580.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Icon Library</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span></div>
         <div class="short-desc">120 Streaming and General Use icons for you to use when creating your own Loupedeck profiles.</div>
@@ -3111,7 +2929,6 @@ The Complete Package are available @ VIVRE-MOTION</div>
             <div class="card-title">System Office Icon Sample</div>
             <div class="card-author">VIVRE-MOTION</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Vivre_Motion_icon_95a122039f.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Icon Library</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span></div>
         <div class="short-desc">40 Windows 11 and Office System Icons Sample Pack for the optimal business day.</div>
@@ -3128,7 +2945,6 @@ The Complete Package are available @ VIVRE-MOTION</div>
             <div class="card-title">Teams Icon Sample</div>
             <div class="card-author">VIVRE-MOTION</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Vivre_Motion_icon_3d38845b2c.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Icon Library</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span> <span class="badge badge-category">Communication</span></div>
         <div class="short-desc">80 Microsoft Teams Interface Sample Pack Icons</div>
@@ -3145,7 +2961,6 @@ The Complete Package are available @ VIVRE-MOTION</div>
             <div class="card-title">Unique Icons</div>
             <div class="card-author">OWN3D</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/brandimagelogo_8fba54c654.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Icon Library</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span></div>
         <div class="short-desc">188 high-quality Loupedeck icons for every use case</div>
@@ -3162,7 +2977,6 @@ The Complete Package are available @ VIVRE-MOTION</div>
             <div class="card-title">Visio 365 Icon Sample</div>
             <div class="card-author">VIVRE-MOTION</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Vivre_Motion_icon_8eb29c9fd0.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Icon Library</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span></div>
         <div class="short-desc">50 Microsoft Visio 365 Ribbon Menu Sample Pack Icons</div>
@@ -3179,7 +2993,6 @@ The Complete Package are available @ VIVRE-MOTION</div>
             <div class="card-title">VLC Media Player</div>
             <div class="card-author">VIVRE-MOTION</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Vivre_Motion_icon_b3e929cabf.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Icon Library</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span> <span class="badge badge-category">Media</span></div>
         <div class="short-desc">30 VLC-Player Sample Pack Icons to optimize your Meeting Workflow
@@ -3197,7 +3010,6 @@ The Complete Packages are available @ VIVRE-MOTION</div>
             <div class="card-title">Windows 98 SE Icon Sample</div>
             <div class="card-author">VIVRE-MOTION</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Vivre_Motion_icon_3ec9d6fec6.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Icon Library</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span> <span class="badge badge-category">Productivity</span></div>
         <div class="short-desc">50 Microsoft Windows 98 SE Operating System Retro Vintage Sample Pack Icons</div>
@@ -3214,7 +3026,6 @@ The Complete Packages are available @ VIVRE-MOTION</div>
             <div class="card-title">Zoom Icons</div>
             <div class="card-author">SideshowFX</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Sideshow_FX_icon_eb150d7fbc.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Icon Library</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span></div>
         <div class="short-desc">92 Zoom icons for you to use when creating your own Loupedeck profiles.</div>
@@ -3237,7 +3048,6 @@ The Complete Packages are available @ VIVRE-MOTION</div>
             <div class="card-title">Air Horn Soundpack</div>
             <div class="card-author">Blerp</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Blerp_b9f9813b16.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Sound Library</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span> <span class="badge badge-category">Audio</span></div>
         <div class="short-desc">Sounds created by Blerp Inc.</div>
@@ -3254,7 +3064,6 @@ The Complete Packages are available @ VIVRE-MOTION</div>
             <div class="card-title">Jump Scares SoundPack</div>
             <div class="card-author">Blerp</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Blerp_c8040146e1.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Sound Library</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span> <span class="badge badge-category">Audio</span></div>
         <div class="short-desc">Sounds created by Blerp Inc.</div>
@@ -3271,7 +3080,6 @@ The Complete Packages are available @ VIVRE-MOTION</div>
             <div class="card-title">Streamer Starter Pack</div>
             <div class="card-author">Blerp</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Blerp_9a4f2e03dd.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Sound Library</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span> <span class="badge badge-category">Audio</span></div>
         <div class="short-desc">Sounds created by Blerp Inc.</div>
@@ -3288,7 +3096,6 @@ The Complete Packages are available @ VIVRE-MOTION</div>
             <div class="card-title">Twitch Sound Emotes</div>
             <div class="card-author">Blerp</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Blerp_7bdaa4199d.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Sound Library</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span> <span class="badge badge-category">Audio</span></div>
         <div class="short-desc">Sounds created by Blerp Inc.</div>
@@ -3305,7 +3112,6 @@ The Complete Packages are available @ VIVRE-MOTION</div>
             <div class="card-title">Voicy Sound FX for Streamers</div>
             <div class="card-author">Voicy</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Voicy_20_Logo_20_Icon_f70451a4d6.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Sound Library</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span></div>
         <div class="short-desc">25 Sound FX for Streamers by Voicy</div>
@@ -3321,7 +3127,6 @@ The Complete Packages are available @ VIVRE-MOTION</div>
             <div class="card-title">Voicy Sound Memes for Streamers</div>
             <div class="card-author">Voicy</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/Voicy_20_Logo_20_Icon_14f1f0f03f.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Sound Library</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span></div>
         <div class="short-desc">25 Sound Memes for Streamers by Voicy</div>
@@ -3343,7 +3148,6 @@ The Complete Packages are available @ VIVRE-MOTION</div>
             <div class="card-title">Loke Roos Preset Pack</div>
             <div class="card-author">Loke Roos</div>
           </div>
-          <img class="icon" src="https://marketplace.logitech.com/resources/1/S_Wicon_Lightroom_2c7c438f86.png" alt="" loading="lazy" />
         </div>
         <div class="badges"><span class="badge badge-type">Preset</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Win</span> <span class="badge badge-mac">Mac OS</span></div>
         <div class="short-desc">A collection of presets by Loke Roos</div>
@@ -3360,10 +3164,12 @@ The Complete Packages are available @ VIVRE-MOTION</div>
 <div class="empty-state" id="empty-state">No packages match the current search and filter.</div>
 
 <footer>
-  <span>Generated 2026-12-16T11:07:46.774Z.</span>
-  <span>184 public packages.</span>
-  <span>88 records hidden pending review, display data, or download archival.</span>
-  <span><a href="notice.html">Marketplace notice</a></span>
+  Loupedeck software 5.9.x &mdash; Legacy Marketplace archived for existing users. No longer maintained.
+  &nbsp;&middot;&nbsp; <a href="notice.html">About this page</a>
+  &nbsp;&middot;&nbsp; <a href="https://www.logitech.com/en-us/tos/terms.html" target="_blank" rel="noopener noreferrer">Terms of Use</a>
+  <br />
+  If you are an author of any of the archived assets and wish to have your content removed, contact us at
+  <a href="mailto:marketplacecontribute@logitech.com">marketplacecontribute@logitech.com</a>.
 </footer>
 
 <script>

@@ -282,13 +282,10 @@ function typeRank(type) {
 
 function renderPage({ marketplace, marketplaceId, records, hiddenCount, generatedAt }) {
   const title = marketplace.title ?? `Loupedeck Marketplace ${marketplaceId}`;
-  const softwareRange = marketplace.softwareRange ? `software ${marketplace.softwareRange}` : 'Loupedeck software';
+  const softwareRange = marketplace.softwareRange ? `software ${marketplace.softwareRange}` : 'software';
   const sections = groupByType(records);
   const filterButtons = renderFilterButtons(sections);
   const sectionHtml = [...sections.entries()].map(([type, typeRecords]) => renderSection(type, typeRecords)).join('\n\n');
-  const hiddenNote = hiddenCount > 0
-    ? `<span>${hiddenCount} record${hiddenCount === 1 ? '' : 's'} hidden pending review, display data, or download archival.</span>`
-    : '<span>All manifest records with downloads passed public-page checks.</span>';
 
   return `<!DOCTYPE html>
 <html lang="en">
@@ -315,6 +312,7 @@ function renderPage({ marketplace, marketplaceId, records, hiddenCount, generate
     header h1 { font-size: 1.6rem; color: #F0F0F0; }
     header p { color: #9E9CA0; margin-top: 6px; font-size: 0.9rem; line-height: 1.5; }
     header a { color: #BEA1FE; }
+    header .version { color: #BEA1FE; font-weight: 600; }
     .toolbar {
       padding: 20px 32px;
       display: flex;
@@ -374,15 +372,6 @@ function renderPage({ marketplace, marketplaceId, records, hiddenCount, generate
     .title-wrap { min-width: 0; }
     .card-title { font-size: 1rem; font-weight: 600; color: #F0F0F0; overflow-wrap: anywhere; }
     .card-author { font-size: 0.8rem; color: #848287; margin-top: 3px; overflow-wrap: anywhere; }
-    .icon {
-      width: 44px;
-      height: 44px;
-      border-radius: 8px;
-      object-fit: cover;
-      background: #29282A;
-      border: 1px solid #4A484B;
-      flex: 0 0 auto;
-    }
     .badges { display: flex; gap: 6px; flex-wrap: wrap; }
     .badge {
       font-size: 0.7rem;
@@ -455,13 +444,9 @@ function renderPage({ marketplace, marketplaceId, records, hiddenCount, generate
     }
     .hidden { display: none !important; }
     footer {
-      display: flex;
-      gap: 10px;
-      justify-content: center;
-      flex-wrap: wrap;
       text-align: center;
       padding: 32px;
-      color: #666468;
+      color: #9E9CA0;
       font-size: 0.8rem;
       border-top: 1px solid #4A484B;
     }
@@ -477,7 +462,7 @@ function renderPage({ marketplace, marketplaceId, records, hiddenCount, generate
 <body>
 <header>
   <h1>${escapeHtml(title)}</h1>
-  <p>Static archive of Loupedeck Marketplace packages for ${escapeHtml(softwareRange)}. Downloads are served from reviewed manifest links and do not require a Loupedeck account.</p>
+  <p>Archive of plugins, profiles and content packs for <span class="version">Loupedeck software${marketplace.softwareRange ? ` ${escapeHtml(marketplace.softwareRange)}` : ''}</span>.</p>
 </header>
 
 <div class="toolbar">
@@ -492,10 +477,12 @@ ${sectionHtml || renderEmptyContent()}
 <div class="empty-state" id="empty-state">No packages match the current search and filter.</div>
 
 <footer>
-  <span>Generated ${escapeHtml(generatedAt)}.</span>
-  <span>${records.length} public package${records.length === 1 ? '' : 's'}.</span>
-  ${hiddenNote}
-  <span><a href="notice.html">Marketplace notice</a></span>
+  Loupedeck ${escapeHtml(softwareRange)} &mdash; Legacy Marketplace archived for existing users. No longer maintained.
+  &nbsp;&middot;&nbsp; <a href="notice.html">About this page</a>
+  &nbsp;&middot;&nbsp; <a href="https://www.logitech.com/en-us/tos/terms.html" target="_blank" rel="noopener noreferrer">Terms of Use</a>
+  <br />
+  If you are an author of any of the archived assets and wish to have your content removed, contact us at
+  <a href="mailto:marketplacecontribute@logitech.com">marketplacecontribute@logitech.com</a>.
 </footer>
 
 <script>
@@ -585,9 +572,6 @@ function renderCard(record) {
   const descId = `desc-${record.index}`;
   const description = renderDescription(record.description);
   const badges = renderBadges(record);
-  const icon = record.iconUrl
-    ? `<img class="icon" src="${escapeAttr(record.iconUrl)}" alt="" loading="lazy" />`
-    : '';
   const meta = renderFileMeta(record);
 
   return `      <article class="card" data-type="${escapeAttr(record.type)}" data-search="${escapeAttr(searchText(record))}">
@@ -596,7 +580,6 @@ function renderCard(record) {
             <div class="card-title">${escapeHtml(record.displayName)}</div>
             ${record.author ? `<div class="card-author">${escapeHtml(record.author)}</div>` : ''}
           </div>
-          ${icon}
         </div>
         ${badges}
         ${record.shortDescription ? `<div class="short-desc">${escapeHtml(record.shortDescription)}</div>` : ''}

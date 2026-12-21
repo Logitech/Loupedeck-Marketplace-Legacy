@@ -1,7 +1,7 @@
 {
   "v59": {
     "id": "v59",
-    "title": "Loupedeck Marketplace 5.9.x",
+    "title": "Loupedeck Legacy Marketplace",
     "softwareRange": "5.9.x",
     "outputPath": "marketplaces/v59/index.html",
     "releaseTag": "marketplace-v59",
