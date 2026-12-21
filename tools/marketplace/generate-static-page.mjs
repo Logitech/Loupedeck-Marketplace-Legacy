@@ -604,10 +604,17 @@ function renderBadges(record) {
   return badges.length > 0 ? `<div class="badges">${badges.join(' ')}</div>` : '';
 }
 
+function platformLabel(platform) {
+  const normalized = platform.toLowerCase();
+  if (normalized.includes('win')) return 'Windows';
+  if (normalized.includes('mac')) return 'macOS';
+  return platform;
+}
+
 function renderPlatformBadge(platform) {
   const normalized = platform.toLowerCase();
   const className = normalized.includes('win') ? 'badge-win' : normalized.includes('mac') ? 'badge-mac' : 'badge-device';
-  return `<span class="badge ${className}">${escapeHtml(platform)}</span>`;
+  return `<span class="badge ${className}">${escapeHtml(platformLabel(platform))}</span>`;
 }
 
 function renderFileMeta(record) {
@@ -662,7 +669,7 @@ function searchText(record) {
     record.typeLabel,
     record.version,
     ...record.categories,
-    ...record.platforms,
+    ...record.platforms.map(platformLabel),
     ...record.devices,
     record.shortDescription,
     record.description,
