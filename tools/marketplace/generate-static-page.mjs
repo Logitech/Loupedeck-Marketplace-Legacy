@@ -381,7 +381,7 @@ function renderPage({ marketplace, marketplaceId, records, hiddenCount, generate
       overflow-wrap: anywhere;
     }
     .badge-win { background: #1a3a5c; color: #60a5fa; }
-    .badge-mac { background: #1a3a2e; color: #4ade80; }
+    .badge-mac { background: #1a3a5c; color: #60a5fa; }
     .badge-type { background: #40195D; color: #BEA1FE; }
     .badge-ver { background: #29282A; color: #9E9CA0; }
     .badge-device { background: #1a2e1a; color: #6ee7b7; }
@@ -597,11 +597,22 @@ function renderBadges(record) {
     `<span class="badge badge-type">${escapeHtml(record.typeLabel)}</span>`,
     record.version ? `<span class="badge badge-ver">v${escapeHtml(stripVersionPrefix(record.version))}</span>` : '',
     ...record.platforms.map((platform) => renderPlatformBadge(platform)),
-    ...record.devices.map((device) => `<span class="badge badge-device">${escapeHtml(device)}</span>`),
+    ...record.devices.map((device) => `<span class="badge badge-device">${escapeHtml(deviceLabel(device))}</span>`),
     ...record.categories.map((category) => `<span class="badge badge-category">${escapeHtml(category)}</span>`),
   ].filter(Boolean);
 
   return badges.length > 0 ? `<div class="badges">${badges.join(' ')}</div>` : '';
+}
+
+const DEVICE_LABELS = new Map([
+  ['loupedeck ct', 'CT'],
+  ['loupedeck live', 'Live'],
+  ['loupedeck lives', 'Live S'],
+  ['loupedeck +', 'Loupedeck+'],
+]);
+
+function deviceLabel(device) {
+  return DEVICE_LABELS.get(device.trim().toLowerCase()) ?? device;
 }
 
 function platformLabel(platform) {
@@ -670,7 +681,7 @@ function searchText(record) {
     record.version,
     ...record.categories,
     ...record.platforms.map(platformLabel),
-    ...record.devices,
+    ...record.devices.map(deviceLabel),
     record.shortDescription,
     record.description,
   ].join(' ').toLowerCase();
