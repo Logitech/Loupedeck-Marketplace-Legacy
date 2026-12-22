@@ -475,8 +475,8 @@ function renderPage({ marketplace, marketplaceId, records, hiddenCount, generate
   <h1>${escapeHtml(title)}</h1>
   <p>Archive of plugins, profiles and content packs for <span class="version">Loupedeck software${marketplace.softwareRange ? ` ${escapeHtml(marketplace.softwareRange)}` : ''}</span>.</p>
 <div class="notice">
-  <strong>Packages on this marketplace are no longer maintained.</strong>${marketplace.incompatibleFrom ? `
-  They do not work with Loupedeck ${escapeHtml(marketplace.incompatibleFrom)} or newer versions.` : ''}
+  <strong>Packages on this marketplace are no longer maintained.</strong>
+  Compatibility with the client applications and their latest versions is not guaranteed.
 </div>
 </header>
 

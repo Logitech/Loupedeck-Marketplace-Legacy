@@ -3,7 +3,6 @@
     "id": "v59",
     "title": "Loupedeck Legacy Marketplace",
     "softwareRange": "5.9.x",
-    "incompatibleFrom": "6.0",
     "outputPath": "marketplaces/v59/index.html",
     "releaseTag": "marketplace-v59",
     "releaseDownloadBaseUrl": "https://github.com/Logitech/Loupedeck-Marketplace-Legacy/releases/download",
