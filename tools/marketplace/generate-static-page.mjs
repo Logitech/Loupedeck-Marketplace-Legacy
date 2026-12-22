@@ -282,7 +282,6 @@ function typeRank(type) {
 
 function renderPage({ marketplace, marketplaceId, records, hiddenCount, generatedAt }) {
   const title = marketplace.title ?? `Loupedeck Marketplace ${marketplaceId}`;
-  const softwareRange = marketplace.softwareRange ? `software ${marketplace.softwareRange}` : 'software';
   const sections = groupByType(records);
   const filterButtons = renderFilterButtons(sections);
   const sectionHtml = [...sections.entries()].map(([type, typeRecords]) => renderSection(type, typeRecords)).join('\n\n');
@@ -313,6 +312,18 @@ function renderPage({ marketplace, marketplaceId, records, hiddenCount, generate
     header p { color: #9E9CA0; margin-top: 6px; font-size: 0.9rem; line-height: 1.5; }
     header a { color: #BEA1FE; }
     header .version { color: #BEA1FE; font-weight: 600; }
+    .notice {
+      margin: 14px 0 0;
+      padding: 12px 16px;
+      background: #18161B;
+      border: 1px solid #4A484B;
+      border-left: 4px solid #BEA1FE;
+      border-radius: 6px;
+      color: #9E9CA0;
+      font-size: 0.9rem;
+      line-height: 1.5;
+    }
+    .notice strong { color: #F0F0F0; }
     .toolbar {
       padding: 20px 32px;
       display: flex;
@@ -463,6 +474,10 @@ function renderPage({ marketplace, marketplaceId, records, hiddenCount, generate
 <header>
   <h1>${escapeHtml(title)}</h1>
   <p>Archive of plugins, profiles and content packs for <span class="version">Loupedeck software${marketplace.softwareRange ? ` ${escapeHtml(marketplace.softwareRange)}` : ''}</span>.</p>
+<div class="notice">
+  <strong>Packages on this marketplace are no longer maintained.</strong>${marketplace.incompatibleFrom ? `
+  They do not work with Loupedeck ${escapeHtml(marketplace.incompatibleFrom)} or newer versions.` : ''}
+</div>
 </header>
 
 <div class="toolbar">
@@ -477,8 +492,7 @@ ${sectionHtml || renderEmptyContent()}
 <div class="empty-state" id="empty-state">No packages match the current search and filter.</div>
 
 <footer>
-  Loupedeck ${escapeHtml(softwareRange)} &mdash; Legacy Marketplace archived for existing users. No longer maintained.
-  &nbsp;&middot;&nbsp; <a href="notice.html">About this page</a>
+  <a href="notice.html">About this page</a>
   &nbsp;&middot;&nbsp; <a href="https://www.logitech.com/en-us/tos/terms.html" target="_blank" rel="noopener noreferrer">Terms of Use</a>
   <br />
   If you are an author of any of the archived assets and wish to have your content removed, contact us at
