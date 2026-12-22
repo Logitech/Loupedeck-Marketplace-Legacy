@@ -4,6 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Loupedeck Legacy Marketplace</title>
+  <link rel="icon" href="assets/favicon/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/favicon/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/favicon/apple-touch-icon.png" />
   <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -20,6 +23,7 @@
     }
     header h1 { font-size: 1.6rem; color: #F0F0F0; }
     header p { color: #9E9CA0; margin-top: 6px; font-size: 0.9rem; }
+    header .version { color: #BEA1FE; font-weight: 600; }
     .toolbar {
       padding: 20px 32px;
       display: flex;
@@ -84,7 +88,7 @@
       font-weight: 500;
     }
     .badge-win  { background: #1a3a5c; color: #60a5fa; }
-    .badge-mac  { background: #1a3a2e; color: #4ade80; }
+    .badge-mac  { background: #1a3a5c; color: #60a5fa; }
     .badge-type { background: #40195D; color: #BEA1FE; }
     .badge-ver    { background: #29282A; color: #9E9CA0; }
     .badge-device { background: #1a2e1a; color: #6ee7b7; }
@@ -144,7 +148,7 @@
     footer {
       text-align: center;
       padding: 32px;
-      color: #666468;
+      color: #9E9CA0;
       font-size: 0.8rem;
       border-top: 1px solid #4A484B;
     }
@@ -155,7 +159,7 @@
 <body>
 <header>
   <h1>Loupedeck Legacy Marketplace</h1>
-  <p>Archive of plugins, profiles and content packs for Loupedeck v5.8 or older desktop software.</p>
+  <p>Archive of plugins, profiles and content packs for <span class="version">Loupedeck software 5.8 or older</span>.</p>
 </header>
 
 <div class="toolbar">
@@ -517,31 +521,6 @@ e-mail: info@karada-good.net`);</script>
         <a class="dl-btn" href="https://github.com/Logitech/Loupedeck-Marketplace-Legacy/releases/download/v1.0/LibreHardwareMonitor.lplug4" download>Download</a>
       </div>
     </div>
-    <div class="card" data-type="2" data-search="loupedeck ai assistant loupedeck plugin boost your workflow with ai assistant, a plugin leveraging openai gpt technology!">
-      <div class="card-header">
-        <div>
-          <div class="card-title">Loupedeck AI Assistant</div>
-          <div class="card-author">Loupedeck</div>
-        </div>
-      </div>
-      <div class="badges"><span class="badge badge-type">Plugin</span> <span class="badge badge-ver">v1.2.3</span> <span class="badge badge-win">Windows</span> <span class="badge badge-mac">macOS</span> <span class="badge badge-device">CT</span> <span class="badge badge-device">Live</span> <span class="badge badge-device">LD+</span> <span class="badge badge-device">Live S</span></div>
-      <div class="short-desc">Boost your workflow with AI Assistant, a plugin leveraging OpenAI GPT technology!</div>
-      
-        <button class="desc-toggle" onclick="toggleDesc('desc-355')">Show description ▼</button>
-        <div class="full-desc" id="desc-355">
-          <script>document.getElementById('desc-355').innerHTML = marked.parse(`**Loupedeck AI Assistant**: A powerful plugin combining OpenAI & Loupedeck software for *enhanced productivity*. Access the AI Assistant instantly via your Loupedeck device for:
-- Prompts
-- Answers
-- Text analysis
-Sample prompts include conversation starters, vocabulary, and code snippets.
-
-⚠️ **Caution**: AI may produce inaccurate, harmful, or biased content. Use at your own risk.
-`);</script>
-        </div>
-      <div class="card-footer">
-        <a class="dl-btn" href="https://github.com/Logitech/Loupedeck-Marketplace-Legacy/releases/download/v1.0/AiAssistant.lplug4" download>Download</a>
-      </div>
-    </div>
     <div class="card" data-type="2" data-search="lumiastream lumia stream plugin control lumia stream from your loupedeck with pre-made shortcuts ready to use!">
       <div class="card-header">
         <div>
@@ -775,7 +754,7 @@ Updated for PowerToys v0.69.1.`);</script>
           <div class="card-author">Razer Inc.</div>
         </div>
       </div>
-      <div class="badges"><span class="badge badge-type">Plugin</span> <span class="badge badge-ver">v1.0.1.1</span> <span class="badge badge-win">Windows</span> <span class="badge badge-device">CT</span> <span class="badge badge-device">Live</span> <span class="badge badge-device">LD+</span> <span class="badge badge-device">Live S</span></div>
+      <div class="badges"><span class="badge badge-type">Plugin</span> <span class="badge badge-ver">v1.0.1.1</span> <span class="badge badge-win">Windows</span> <span class="badge badge-device">CT</span> <span class="badge badge-device">Live</span> <span class="badge badge-device">Loupedeck+</span> <span class="badge badge-device">Live S</span></div>
       <div class="short-desc">Allows you to control your Razer Audio Mixer and adjust settings found in Synapse</div>
       
         <button class="desc-toggle" onclick="toggleDesc('desc-336')">Show description ▼</button>
@@ -793,7 +772,7 @@ Updated for PowerToys v0.69.1.`);</script>
           <div class="card-author">Razer Inc.</div>
         </div>
       </div>
-      <div class="badges"><span class="badge badge-type">Plugin</span> <span class="badge badge-ver">v1.0.1.2</span> <span class="badge badge-win">Windows</span> <span class="badge badge-device">CT</span> <span class="badge badge-device">Live</span> <span class="badge badge-device">LD+</span> <span class="badge badge-device">Live S</span></div>
+      <div class="badges"><span class="badge badge-type">Plugin</span> <span class="badge badge-ver">v1.0.1.2</span> <span class="badge badge-win">Windows</span> <span class="badge badge-device">CT</span> <span class="badge badge-device">Live</span> <span class="badge badge-device">Loupedeck+</span> <span class="badge badge-device">Live S</span></div>
       <div class="short-desc">This plugin allows you to take control of your Razer Key Light Chroma to adjust the settings.</div>
       
       <div class="card-footer">
@@ -807,7 +786,7 @@ Updated for PowerToys v0.69.1.`);</script>
           <div class="card-author">Razer Inc.</div>
         </div>
       </div>
-      <div class="badges"><span class="badge badge-type">Plugin</span> <span class="badge badge-ver">v1.0.0.16</span> <span class="badge badge-win">Windows</span> <span class="badge badge-device">CT</span> <span class="badge badge-device">Live</span> <span class="badge badge-device">LD+</span> <span class="badge badge-device">Live S</span></div>
+      <div class="badges"><span class="badge badge-type">Plugin</span> <span class="badge badge-ver">v1.0.0.16</span> <span class="badge badge-win">Windows</span> <span class="badge badge-device">CT</span> <span class="badge badge-device">Live</span> <span class="badge badge-device">Loupedeck+</span> <span class="badge badge-device">Live S</span></div>
       <div class="short-desc">Allows you to control your Razer Kiyo Pro Ultra and adjust settings found in Synapse</div>
       
         <button class="desc-toggle" onclick="toggleDesc('desc-405')">Show description ▼</button>
@@ -825,7 +804,7 @@ Updated for PowerToys v0.69.1.`);</script>
           <div class="card-author">Razer Inc.</div>
         </div>
       </div>
-      <div class="badges"><span class="badge badge-type">Plugin</span> <span class="badge badge-ver">v1.0.1.1</span> <span class="badge badge-win">Windows</span> <span class="badge badge-device">CT</span> <span class="badge badge-device">Live</span> <span class="badge badge-device">LD+</span> <span class="badge badge-device">Live S</span></div>
+      <div class="badges"><span class="badge badge-type">Plugin</span> <span class="badge badge-ver">v1.0.1.1</span> <span class="badge badge-win">Windows</span> <span class="badge badge-device">CT</span> <span class="badge badge-device">Live</span> <span class="badge badge-device">Loupedeck+</span> <span class="badge badge-device">Live S</span></div>
       <div class="short-desc">This plugin allows you to take control of a range of Razer Peripherals.</div>
       
         <button class="desc-toggle" onclick="toggleDesc('desc-365')">Show description ▼</button>
@@ -1005,7 +984,7 @@ Please note that this plugin works with Spotify Premium Only. `);</script>
           <div class="card-author">Dominik Werland</div>
         </div>
       </div>
-      <div class="badges"><span class="badge badge-type">Plugin</span> <span class="badge badge-ver">v1.8.1</span> <span class="badge badge-win">Windows</span> <span class="badge badge-mac">macOS</span> <span class="badge badge-device">CT</span> <span class="badge badge-device">Live</span> <span class="badge badge-device">LD+</span> <span class="badge badge-device">Live S</span></div>
+      <div class="badges"><span class="badge badge-type">Plugin</span> <span class="badge badge-ver">v1.8.1</span> <span class="badge badge-win">Windows</span> <span class="badge badge-mac">macOS</span> <span class="badge badge-device">CT</span> <span class="badge badge-device">Live</span> <span class="badge badge-device">Loupedeck+</span> <span class="badge badge-device">Live S</span></div>
       <div class="short-desc">This plugin lets you control RME's audio interfaces that support the TotalMix FX control application from your Loupedeck</div>
       
       <div class="card-footer">
@@ -1019,7 +998,7 @@ Please note that this plugin works with Spotify Premium Only. `);</script>
           <div class="card-author">Loupedeck</div>
         </div>
       </div>
-      <div class="badges"><span class="badge badge-type">Plugin</span> <span class="badge badge-ver">v5.8.1.10004</span> <span class="badge badge-win">Windows</span> <span class="badge badge-mac">macOS</span> <span class="badge badge-device">CT</span> <span class="badge badge-device">Live</span> <span class="badge badge-device">LD+</span> <span class="badge badge-device">Live S</span></div>
+      <div class="badges"><span class="badge badge-type">Plugin</span> <span class="badge badge-ver">v5.8.1.10004</span> <span class="badge badge-win">Windows</span> <span class="badge badge-mac">macOS</span> <span class="badge badge-device">CT</span> <span class="badge badge-device">Live</span> <span class="badge badge-device">Loupedeck+</span> <span class="badge badge-device">Live S</span></div>
       <div class="short-desc">Control your Twitch channel directly from your Loupedeck console.</div>
       
         <button class="desc-toggle" onclick="toggleDesc('desc-353')">Show description ▼</button>
@@ -1168,7 +1147,7 @@ This Loupedeck Plugin allows you to control your [VoiceMeeter](https://voicemeet
           <div class="card-author">NotADoctor99</div>
         </div>
       </div>
-      <div class="badges"><span class="badge badge-type">Plugin</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Windows</span> <span class="badge badge-device">CT</span> <span class="badge badge-device">Live</span> <span class="badge badge-device">LD+</span> <span class="badge badge-device">Live S</span></div>
+      <div class="badges"><span class="badge badge-type">Plugin</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Windows</span> <span class="badge badge-device">CT</span> <span class="badge badge-device">Live</span> <span class="badge badge-device">Loupedeck+</span> <span class="badge badge-device">Live S</span></div>
       <div class="short-desc">Adds features that are missing from the Loupedeck &quot;Volume Mixer&quot; control center</div>
       
         <button class="desc-toggle" onclick="toggleDesc('desc-354')">Show description ▼</button>
@@ -1188,7 +1167,7 @@ This Loupedeck Plugin allows you to control your [VoiceMeeter](https://voicemeet
           <div class="card-author">NotADoctor99</div>
         </div>
       </div>
-      <div class="badges"><span class="badge badge-type">Plugin</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Windows</span> <span class="badge badge-device">CT</span> <span class="badge badge-device">Live</span> <span class="badge badge-device">LD+</span> <span class="badge badge-device">Live S</span></div>
+      <div class="badges"><span class="badge badge-type">Plugin</span> <span class="badge badge-ver">v1.0</span> <span class="badge badge-win">Windows</span> <span class="badge badge-device">CT</span> <span class="badge badge-device">Live</span> <span class="badge badge-device">Loupedeck+</span> <span class="badge badge-device">Live S</span></div>
       <div class="short-desc">Easily launch Windows Store applications like Calculator, Notepad, Paint, Netflix, Skype or Affinity Photo.</div>
       
         <button class="desc-toggle" onclick="toggleDesc('desc-348')">Show description ▼</button>
@@ -2947,7 +2926,7 @@ The Complete Package are available @ VIVRE-MOTION</div>
 </div>
 
 <footer>
-  Loupedeck v5.8 or older &mdash; Legacy Marketplace archived for existing users. No longer maintained.
+  Loupedeck software 5.8 or older &mdash; Legacy Marketplace archived for existing users. No longer maintained.
   &nbsp;&middot;&nbsp; <a href="notice.html">About this page</a>
   &nbsp;&middot;&nbsp; <a href="https://www.logitech.com/en-us/tos/terms.html" target="_blank">Terms of Use</a>
   <br />

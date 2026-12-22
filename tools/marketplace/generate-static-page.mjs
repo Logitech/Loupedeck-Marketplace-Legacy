@@ -282,13 +282,10 @@ function typeRank(type) {
 
 function renderPage({ marketplace, marketplaceId, records, hiddenCount, generatedAt }) {
   const title = marketplace.title ?? `Loupedeck Marketplace ${marketplaceId}`;
-  const softwareRange = marketplace.softwareRange ? ` for software ${marketplace.softwareRange}` : '';
+  const softwareRange = marketplace.softwareRange ? `software ${marketplace.softwareRange}` : 'software';
   const sections = groupByType(records);
   const filterButtons = renderFilterButtons(sections);
   const sectionHtml = [...sections.entries()].map(([type, typeRecords]) => renderSection(type, typeRecords)).join('\n\n');
-  const hiddenNote = hiddenCount > 0
-    ? `<span>${hiddenCount} record${hiddenCount === 1 ? '' : 's'} hidden pending review, display data, or download archival.</span>`
-    : '<span>All manifest records with downloads passed public-page checks.</span>';
 
   return `<!DOCTYPE html>
 <html lang="en">
@@ -296,6 +293,9 @@ function renderPage({ marketplace, marketplaceId, records, hiddenCount, generate
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>${escapeHtml(title)}</title>
+  <link rel="icon" href="../../assets/favicon/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="../../assets/favicon/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="../../assets/favicon/apple-touch-icon.png" />
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     body {
@@ -312,6 +312,7 @@ function renderPage({ marketplace, marketplaceId, records, hiddenCount, generate
     header h1 { font-size: 1.6rem; color: #F0F0F0; }
     header p { color: #9E9CA0; margin-top: 6px; font-size: 0.9rem; line-height: 1.5; }
     header a { color: #BEA1FE; }
+    header .version { color: #BEA1FE; font-weight: 600; }
     .toolbar {
       padding: 20px 32px;
       display: flex;
@@ -371,15 +372,6 @@ function renderPage({ marketplace, marketplaceId, records, hiddenCount, generate
     .title-wrap { min-width: 0; }
     .card-title { font-size: 1rem; font-weight: 600; color: #F0F0F0; overflow-wrap: anywhere; }
     .card-author { font-size: 0.8rem; color: #848287; margin-top: 3px; overflow-wrap: anywhere; }
-    .icon {
-      width: 44px;
-      height: 44px;
-      border-radius: 8px;
-      object-fit: cover;
-      background: #29282A;
-      border: 1px solid #4A484B;
-      flex: 0 0 auto;
-    }
     .badges { display: flex; gap: 6px; flex-wrap: wrap; }
     .badge {
       font-size: 0.7rem;
@@ -389,7 +381,7 @@ function renderPage({ marketplace, marketplaceId, records, hiddenCount, generate
       overflow-wrap: anywhere;
     }
     .badge-win { background: #1a3a5c; color: #60a5fa; }
-    .badge-mac { background: #1a3a2e; color: #4ade80; }
+    .badge-mac { background: #1a3a5c; color: #60a5fa; }
     .badge-type { background: #40195D; color: #BEA1FE; }
     .badge-ver { background: #29282A; color: #9E9CA0; }
     .badge-device { background: #1a2e1a; color: #6ee7b7; }
@@ -452,13 +444,9 @@ function renderPage({ marketplace, marketplaceId, records, hiddenCount, generate
     }
     .hidden { display: none !important; }
     footer {
-      display: flex;
-      gap: 10px;
-      justify-content: center;
-      flex-wrap: wrap;
       text-align: center;
       padding: 32px;
-      color: #666468;
+      color: #9E9CA0;
       font-size: 0.8rem;
       border-top: 1px solid #4A484B;
     }
@@ -474,7 +462,7 @@ function renderPage({ marketplace, marketplaceId, records, hiddenCount, generate
 <body>
 <header>
   <h1>${escapeHtml(title)}</h1>
-  <p>Static archive of v5.9 marketplace packages${escapeHtml(softwareRange)}. Downloads are served from reviewed manifest links and do not require a Loupedeck account.</p>
+  <p>Archive of plugins, profiles and content packs for <span class="version">Loupedeck software${marketplace.softwareRange ? ` ${escapeHtml(marketplace.softwareRange)}` : ''}</span>.</p>
 </header>
 
 <div class="toolbar">
@@ -489,10 +477,12 @@ ${sectionHtml || renderEmptyContent()}
 <div class="empty-state" id="empty-state">No packages match the current search and filter.</div>
 
 <footer>
-  <span>Generated ${escapeHtml(generatedAt)}.</span>
-  <span>${records.length} public package${records.length === 1 ? '' : 's'}.</span>
-  ${hiddenNote}
-  <span><a href="notice.html">Marketplace notice</a></span>
+  Loupedeck ${escapeHtml(softwareRange)} &mdash; Legacy Marketplace archived for existing users. No longer maintained.
+  &nbsp;&middot;&nbsp; <a href="notice.html">About this page</a>
+  &nbsp;&middot;&nbsp; <a href="https://www.logitech.com/en-us/tos/terms.html" target="_blank" rel="noopener noreferrer">Terms of Use</a>
+  <br />
+  If you are an author of any of the archived assets and wish to have your content removed, contact us at
+  <a href="mailto:marketplacecontribute@logitech.com">marketplacecontribute@logitech.com</a>.
 </footer>
 
 <script>
@@ -582,9 +572,6 @@ function renderCard(record) {
   const descId = `desc-${record.index}`;
   const description = renderDescription(record.description);
   const badges = renderBadges(record);
-  const icon = record.iconUrl
-    ? `<img class="icon" src="${escapeAttr(record.iconUrl)}" alt="" loading="lazy" />`
-    : '';
   const meta = renderFileMeta(record);
 
   return `      <article class="card" data-type="${escapeAttr(record.type)}" data-search="${escapeAttr(searchText(record))}">
@@ -593,7 +580,6 @@ function renderCard(record) {
             <div class="card-title">${escapeHtml(record.displayName)}</div>
             ${record.author ? `<div class="card-author">${escapeHtml(record.author)}</div>` : ''}
           </div>
-          ${icon}
         </div>
         ${badges}
         ${record.shortDescription ? `<div class="short-desc">${escapeHtml(record.shortDescription)}</div>` : ''}
@@ -611,17 +597,35 @@ function renderBadges(record) {
     `<span class="badge badge-type">${escapeHtml(record.typeLabel)}</span>`,
     record.version ? `<span class="badge badge-ver">v${escapeHtml(stripVersionPrefix(record.version))}</span>` : '',
     ...record.platforms.map((platform) => renderPlatformBadge(platform)),
-    ...record.devices.map((device) => `<span class="badge badge-device">${escapeHtml(device)}</span>`),
+    ...record.devices.map((device) => `<span class="badge badge-device">${escapeHtml(deviceLabel(device))}</span>`),
     ...record.categories.map((category) => `<span class="badge badge-category">${escapeHtml(category)}</span>`),
   ].filter(Boolean);
 
   return badges.length > 0 ? `<div class="badges">${badges.join(' ')}</div>` : '';
 }
 
+const DEVICE_LABELS = new Map([
+  ['loupedeck ct', 'CT'],
+  ['loupedeck live', 'Live'],
+  ['loupedeck lives', 'Live S'],
+  ['loupedeck +', 'Loupedeck+'],
+]);
+
+function deviceLabel(device) {
+  return DEVICE_LABELS.get(device.trim().toLowerCase()) ?? device;
+}
+
+function platformLabel(platform) {
+  const normalized = platform.toLowerCase();
+  if (normalized.includes('win')) return 'Windows';
+  if (normalized.includes('mac')) return 'macOS';
+  return platform;
+}
+
 function renderPlatformBadge(platform) {
   const normalized = platform.toLowerCase();
   const className = normalized.includes('win') ? 'badge-win' : normalized.includes('mac') ? 'badge-mac' : 'badge-device';
-  return `<span class="badge ${className}">${escapeHtml(platform)}</span>`;
+  return `<span class="badge ${className}">${escapeHtml(platformLabel(platform))}</span>`;
 }
 
 function renderFileMeta(record) {
@@ -676,8 +680,8 @@ function searchText(record) {
     record.typeLabel,
     record.version,
     ...record.categories,
-    ...record.platforms,
-    ...record.devices,
+    ...record.platforms.map(platformLabel),
+    ...record.devices.map(deviceLabel),
     record.shortDescription,
     record.description,
   ].join(' ').toLowerCase();
